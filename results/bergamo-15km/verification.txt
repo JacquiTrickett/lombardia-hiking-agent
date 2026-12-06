@@ -1,0 +1,5 @@
+San Giorgio loop (651A) (12496778): 17.40 km by road, about 22 min.
+Saved forecast matches this trailhead and the requested local date.
+Spinone al Lago loop (605) (12252749): 25.21 km by road, about 34 min.
+0 remain after checking every saved drive against the 15 km cap.
+Verified empty eligible ID set and pre-shortlist count. Display order is empty.

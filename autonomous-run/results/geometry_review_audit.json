@@ -1,0 +1,859 @@
+{
+  "reviewed_count": 16,
+  "confirmed_closed_trace_ids": [
+    "4558985"
+  ],
+  "hike_count_if_confirmed_trace_accepted": 119,
+  "guided_geographic_passes_in_review": 0,
+  "saved_routed_records_in_review": 0,
+  "connectors_matching_both_termini": [
+    {
+      "trail_id": "14047739",
+      "connector_id": "2128626",
+      "ref": "121",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/4981",
+      "horizontal_length_m": 11.85,
+      "edge_count": 1,
+      "saved_third_ordinates": [
+        0
+      ]
+    },
+    {
+      "trail_id": "12275702",
+      "connector_id": "9807829",
+      "ref": "233",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/9507",
+      "horizontal_length_m": 1791.58,
+      "edge_count": 98,
+      "saved_third_ordinates": [
+        0
+      ]
+    }
+  ],
+  "trails": [
+    {
+      "id": "11092843",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "222",
+      "saved_name": null,
+      "saved_from": "Casere",
+      "saved_to": "Sasso del Ferro-Casere",
+      "saved_distance_km": 3.7,
+      "saved_ascent_m": 337,
+      "saved_descent_m": 299,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/9749",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 2,
+        "2": 140
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": 861.23,
+      "distinct_trace_length_m": 2744.71,
+      "trace_length_with_recorded_repeats_m": 2744.71,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 2744.71,
+          "edge_multiplicities": {
+            "1": 141
+          }
+        }
+      ]
+    },
+    {
+      "id": "12275702",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "233A",
+      "saved_name": "Giro dei Laghi",
+      "saved_from": "Cardeto",
+      "saved_to": "Cardeto",
+      "saved_distance_km": 2.5,
+      "saved_ascent_m": 270,
+      "saved_descent_m": 23,
+      "saved_description": "Il giro si chiude con parte del sentiero 233",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/9505",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 2,
+        "2": 172
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": 1425.59,
+      "distinct_trace_length_m": 2530.4,
+      "trace_length_with_recorded_repeats_m": 2530.4,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 2530.4,
+          "edge_multiplicities": {
+            "1": 173
+          }
+        }
+      ]
+    },
+    {
+      "id": "12900130",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "154",
+      "saved_name": "Giro del Sole e della Luna",
+      "saved_from": "Agra",
+      "saved_to": "Agra",
+      "saved_distance_km": 5.1,
+      "saved_ascent_m": 386,
+      "saved_descent_m": 389,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/4454",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 1,
+        "2": 201,
+        "3": 1
+      },
+      "cycles_in_distinct_trace": 1,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 5041.86,
+      "trace_length_with_recorded_repeats_m": 5041.86,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 26.14,
+          "edge_multiplicities": {
+            "1": 3
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            3
+          ],
+          "closed_section": true,
+          "length_m": 5015.72,
+          "edge_multiplicities": {
+            "1": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "14047739",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "121F",
+      "saved_name": "121F Giro Panoramico",
+      "saved_from": "Graglio",
+      "saved_to": "Graglio",
+      "saved_distance_km": 3.9,
+      "saved_ascent_m": 242,
+      "saved_descent_m": 269,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/5319",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 2,
+        "2": 200
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": 11.85,
+      "distinct_trace_length_m": 3916.21,
+      "trace_length_with_recorded_repeats_m": 3916.21,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 3916.21,
+          "edge_multiplicities": {
+            "1": 201
+          }
+        }
+      ]
+    },
+    {
+      "id": "14458952",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "419",
+      "saved_name": null,
+      "saved_from": "Grantola",
+      "saved_to": "Grantola",
+      "saved_distance_km": 5.44,
+      "saved_ascent_m": 175,
+      "saved_descent_m": 175,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/18946",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 1,
+        "2": 289,
+        "3": 1
+      },
+      "cycles_in_distinct_trace": 1,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 4969.26,
+      "trace_length_with_recorded_repeats_m": 4969.26,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 398.55,
+          "edge_multiplicities": {
+            "1": 36
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            3
+          ],
+          "closed_section": true,
+          "length_m": 4570.7,
+          "edge_multiplicities": {
+            "1": 255
+          }
+        }
+      ]
+    },
+    {
+      "id": "14714406",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "T",
+      "saved_flag": "yes",
+      "saved_ref": "525",
+      "saved_name": "Anello Storico di Castiglione",
+      "saved_from": "",
+      "saved_to": "",
+      "saved_distance_km": 1.6,
+      "saved_ascent_m": 65,
+      "saved_descent_m": 68,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/17360",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 2,
+        "2": 67
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": 6.23,
+      "distinct_trace_length_m": 1633.24,
+      "trace_length_with_recorded_repeats_m": 1633.24,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 1633.24,
+          "edge_multiplicities": {
+            "1": 68
+          }
+        }
+      ]
+    },
+    {
+      "id": "15003444",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "464",
+      "saved_name": "Valle dei Morti",
+      "saved_from": "Trebbio Treviso B.no",
+      "saved_to": "Trebbio Treviso B.no",
+      "saved_distance_km": 7,
+      "saved_ascent_m": 190,
+      "saved_descent_m": 180,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/216",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 1,
+        "2": 514,
+        "3": 1
+      },
+      "cycles_in_distinct_trace": 1,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 6492.82,
+      "trace_length_with_recorded_repeats_m": 6492.82,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 110.1,
+          "edge_multiplicities": {
+            "1": 17
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            3
+          ],
+          "closed_section": true,
+          "length_m": 6382.72,
+          "edge_multiplicities": {
+            "1": 499
+          }
+        }
+      ]
+    },
+    {
+      "id": "15713902",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "914",
+      "saved_name": "Sentiero dei Bucaneve",
+      "saved_from": "Brescia (Via Cesare Noventa)",
+      "saved_to": "Via Cesare Noventa",
+      "saved_distance_km": 3,
+      "saved_ascent_m": 310,
+      "saved_descent_m": 310,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/15930",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 1,
+        "2": 741,
+        "3": 1
+      },
+      "cycles_in_distinct_trace": 1,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 3050.71,
+      "trace_length_with_recorded_repeats_m": 3050.71,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 385.91,
+          "edge_multiplicities": {
+            "1": 19
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            3
+          ],
+          "closed_section": true,
+          "length_m": 2664.8,
+          "edge_multiplicities": {
+            "1": 724
+          }
+        }
+      ]
+    },
+    {
+      "id": "2858428",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "309",
+      "saved_name": "Sentiero 309: Velate - Monte San Francesco - Velate",
+      "saved_from": "Velate",
+      "saved_to": "Velate",
+      "saved_distance_km": 4,
+      "saved_ascent_m": 300,
+      "saved_descent_m": 300,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/18344",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 2,
+        "2": 90,
+        "3": 2
+      },
+      "cycles_in_distinct_trace": 1,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 3039.57,
+      "trace_length_with_recorded_repeats_m": 3478.32,
+      "repeated_edges": 23,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 41.53,
+          "edge_multiplicities": {
+            "1": 3
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 1265.94,
+          "edge_multiplicities": {
+            "1": 35
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 1293.36,
+          "edge_multiplicities": {
+            "1": 33
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 438.75,
+          "edge_multiplicities": {
+            "2": 23
+          }
+        }
+      ]
+    },
+    {
+      "id": "4225834",
+      "original_autonomous_reason": "disconnected trace at stored segment endpoints",
+      "saved_grade": "E",
+      "saved_flag": "no",
+      "saved_ref": "161",
+      "saved_name": "Voltino, Monte Bestone, BVG",
+      "saved_from": "Voltino",
+      "saved_to": "Monte Bestone",
+      "saved_distance_km": 2,
+      "saved_ascent_m": 203,
+      "saved_descent_m": 147,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/16323",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 2,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 3,
+        "2": 138,
+        "3": 1
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 2487.94,
+      "trace_length_with_recorded_repeats_m": 2487.94,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 2004.45,
+          "edge_multiplicities": {
+            "1": 119
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 433.51,
+          "edge_multiplicities": {
+            "1": 20
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 49.99,
+          "edge_multiplicities": {
+            "1": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "4558985",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "506",
+      "saved_name": null,
+      "saved_from": "Gavardo (Monte Magno)",
+      "saved_to": "Monte Magno",
+      "saved_distance_km": 6.8,
+      "saved_ascent_m": 357,
+      "saved_descent_m": 347,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/263",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 1,
+        "2": 417,
+        "3": 1
+      },
+      "cycles_in_distinct_trace": 1,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 6378.17,
+      "trace_length_with_recorded_repeats_m": 6993.65,
+      "repeated_edges": 43,
+      "closed_walk_covers_each_edge_as_recorded": true,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 615.48,
+          "edge_multiplicities": {
+            "2": 43
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            3
+          ],
+          "closed_section": true,
+          "length_m": 5762.68,
+          "edge_multiplicities": {
+            "1": 376
+          }
+        }
+      ]
+    },
+    {
+      "id": "5370008",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "488",
+      "saved_name": null,
+      "saved_from": "Odolo (Cagnatico)",
+      "saved_to": "Cagnatico",
+      "saved_distance_km": 7,
+      "saved_ascent_m": 336,
+      "saved_descent_m": 339,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/16645",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 1,
+        "2": 548,
+        "3": 1
+      },
+      "cycles_in_distinct_trace": 1,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 7341.77,
+      "trace_length_with_recorded_repeats_m": 7341.77,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 106.85,
+          "edge_multiplicities": {
+            "1": 7
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            3
+          ],
+          "closed_section": true,
+          "length_m": 7234.92,
+          "edge_multiplicities": {
+            "1": 543
+          }
+        }
+      ]
+    },
+    {
+      "id": "5370009",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "489",
+      "saved_name": null,
+      "saved_from": "Odolo (Cagnatico)",
+      "saved_to": "Cagnatico",
+      "saved_distance_km": 4.1,
+      "saved_ascent_m": 371,
+      "saved_descent_m": 330,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/251",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 2,
+        "2": 375
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": 377.68,
+      "distinct_trace_length_m": 4089.37,
+      "trace_length_with_recorded_repeats_m": 4089.37,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 4089.37,
+          "edge_multiplicities": {
+            "1": 376
+          }
+        }
+      ]
+    },
+    {
+      "id": "5402071",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "E",
+      "saved_flag": "yes",
+      "saved_ref": "230",
+      "saved_name": "Via Crocifisso - Gargnano",
+      "saved_from": "Gargnano centro",
+      "saved_to": "Amburana - Gargnano",
+      "saved_distance_km": 1.8,
+      "saved_ascent_m": 210,
+      "saved_descent_m": 27,
+      "saved_description": "Via con fondo in ciottolato ad alto interesse architettonico, con molti scorci panoramici.",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/16317",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 2,
+        "2": 90
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": 1532.18,
+      "distinct_trace_length_m": 1804.71,
+      "trace_length_with_recorded_repeats_m": 1804.71,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 1804.71,
+          "edge_multiplicities": {
+            "1": 91
+          }
+        }
+      ]
+    },
+    {
+      "id": "8042203",
+      "original_autonomous_reason": "disconnected trace at stored segment endpoints",
+      "saved_grade": "E",
+      "saved_flag": "no",
+      "saved_ref": "142",
+      "saved_name": "Pieve - Pregasio",
+      "saved_from": "Pieve Vecchia",
+      "saved_to": "Pregasio",
+      "saved_distance_km": 2.6,
+      "saved_ascent_m": 160,
+      "saved_descent_m": 130,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/16326",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 2,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 3,
+        "2": 173,
+        "3": 1
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": null,
+      "distinct_trace_length_m": 2605.03,
+      "trace_length_with_recorded_repeats_m": 2605.03,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            3
+          ],
+          "closed_section": false,
+          "length_m": 2488.08,
+          "edge_multiplicities": {
+            "1": 165
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 1.12,
+          "edge_multiplicities": {
+            "1": 1
+          }
+        },
+        {
+          "terminal_or_junction_degrees": [
+            3,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 115.83,
+          "edge_multiplicities": {
+            "1": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "8899522",
+      "original_autonomous_reason": "trace topology does not corroborate source loop flag",
+      "saved_grade": "T",
+      "saved_flag": "yes",
+      "saved_ref": "612",
+      "saved_name": "Anello delle fornaci",
+      "saved_from": "Ispra",
+      "saved_to": "Ispra",
+      "saved_distance_km": 4.1,
+      "saved_ascent_m": 153,
+      "saved_descent_m": 151,
+      "saved_description": "",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/3409",
+      "passes_guided_geographic_screen": false,
+      "saved_car_route": false,
+      "segment_endpoint_components": 1,
+      "full_trace_components": 1,
+      "full_trace_distinct_degree_counts": {
+        "1": 2,
+        "2": 219
+      },
+      "cycles_in_distinct_trace": 0,
+      "open_chain_endpoint_gap_m": 7.67,
+      "distinct_trace_length_m": 4125.41,
+      "trace_length_with_recorded_repeats_m": 4125.41,
+      "repeated_edges": 0,
+      "closed_walk_covers_each_edge_as_recorded": false,
+      "sections": [
+        {
+          "terminal_or_junction_degrees": [
+            1,
+            1
+          ],
+          "closed_section": false,
+          "length_m": 4125.41,
+          "edge_multiplicities": {
+            "1": 220
+          }
+        }
+      ]
+    }
+  ]
+}

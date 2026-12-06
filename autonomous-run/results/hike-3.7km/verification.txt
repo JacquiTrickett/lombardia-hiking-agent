@@ -1,0 +1,17 @@
+Saved inputs and filters before the changed cap match the original run
+Constructive walk check reproduced all 1260 T/E route-type decisions
+Geometry regressions verified on saved traces, including Monte Magno and the branched records
+Catalogue: 1436 rows; indexed IDs and files agree
+CAI T or E: 1260 rows; removed 176; {'CAI difficulty outside T/E': 176}
+Confirmed mapped route type: 309 rows; removed 951; {'disconnected trace at stored vertices': 5, 'missing source loop flag': 904, 'trace does not establish a complete mapped loop': 38, 'trace does not establish an outbound path between two termini': 4}
+Usable whole-hike distance: 307 rows; removed 2; {'missing or unusable mapped distance': 2}
+Whole-hike distance at most 3.7 km: 90 rows; removed 217; {'whole hike exceeds distance limit': 217}
+Usable whole-hike ascent: 90 rows; removed 0; {}
+Whole-hike ascent at most 400 m: 88 rows; removed 2; {'whole hike exceeds ascent limit': 2}
+Documented trailhead: 1 rows; removed 87; {'mapped ridge junction has documented foot access only': 1, 'no corroborated trailhead in saved evidence': 86}
+Saved station-to-trailhead car distance and time: 1 rows; removed 0; {}
+Car route at most 25 km: 0 rows; removed 1; {'saved car route exceeds road limit': 1}
+Forecast coverage among eligible trails: 0 of 0; eligibility unchanged
+Evidence-first eligible count: 0
+Catalogue IDs, filter ledger, source checks, forecast and input fingerprint verified
+Replayed outputs match byte for byte

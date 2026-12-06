@@ -1,0 +1,151 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 17565,
+    "relation_id": 9440089,
+    "source": "survey:CAI",
+    "cai_scale": "EE",
+    "from": "288 ex 9",
+    "to": "Passo del Buco del Tedesco",
+    "ref": "288C",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/17565",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-10-27 13:45:11",
+    "itinerary": [],
+    "name": "Sentiero dei rocciatori",
+    "ascent": 11,
+    "ele_to": 1120,
+    "layers": [
+      4
+    ],
+    "osm_id": 9440089,
+    "descent": 56,
+    "ele_max": 1214,
+    "ele_min": 1057,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.3,
+    "ele_from": 1164,
+    "roundtrip": null,
+    "description": "Sentiero di accesso alla falesia del Forametto",
+    "taxonomy_where": {
+      "R45645": {
+        "en": "Toscolano Maderno",
+        "it": "Toscolano Maderno"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2023-01-04"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          10.5408114,
+          45.6792947,
+          0
+        ],
+        [
+          10.5407562,
+          45.6792196,
+          0
+        ],
+        [
+          10.5406477,
+          45.6791813,
+          0
+        ],
+        [
+          10.540548,
+          45.6790437,
+          0
+        ],
+        [
+          10.5403345,
+          45.6787842,
+          0
+        ],
+        [
+          10.5401782,
+          45.6786366,
+          0
+        ],
+        [
+          10.5400474,
+          45.6786144,
+          0
+        ],
+        [
+          10.5399062,
+          45.6784639,
+          0
+        ],
+        [
+          10.5396093,
+          45.6783827,
+          0
+        ],
+        [
+          10.5395382,
+          45.6782351,
+          0
+        ],
+        [
+          10.5394884,
+          45.6781123,
+          0
+        ],
+        [
+          10.5392331,
+          45.6779101,
+          0
+        ],
+        [
+          10.5391449,
+          45.6777225,
+          0
+        ],
+        [
+          10.5391356,
+          45.6776632,
+          0
+        ],
+        [
+          10.5390733,
+          45.677589,
+          0
+        ],
+        [
+          10.5390574,
+          45.6774775,
+          0
+        ],
+        [
+          10.5388857,
+          45.6773413,
+          0
+        ],
+        [
+          10.5387602,
+          45.6771846,
+          0
+        ],
+        [
+          10.5386332,
+          45.6770758,
+          0
+        ],
+        [
+          10.5385363,
+          45.6769707,
+          0
+        ]
+      ]
+    ]
+  }
+}

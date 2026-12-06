@@ -1,0 +1,1437 @@
+trail_id,route_type,whole_km,whole_ascent_m,first_removal_stage,first_removal_reason
+10047631,,,,Confirmed mapped route type,missing source loop flag
+10294589,,,,Confirmed mapped route type,missing source loop flag
+10736264,,,,Confirmed mapped route type,missing source loop flag
+10736304,,,,Confirmed mapped route type,missing source loop flag
+10740966,,,,Confirmed mapped route type,missing source loop flag
+10740989,,,,Confirmed mapped route type,missing source loop flag
+10741016,,,,Confirmed mapped route type,missing source loop flag
+10741020,,,,Confirmed mapped route type,missing source loop flag
+10741040,,,,Confirmed mapped route type,missing source loop flag
+10741096,,,,CAI T or E,CAI difficulty outside T/E
+10741167,,,,Confirmed mapped route type,missing source loop flag
+10741173,,,,Confirmed mapped route type,missing source loop flag
+10741179,,,,Confirmed mapped route type,missing source loop flag
+10753358,out-and-back,3.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+10932816,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+11067712,loop,,,Usable whole-hike distance,missing or unusable mapped distance
+11068790,,,,Confirmed mapped route type,missing source loop flag
+11092765,,,,Confirmed mapped route type,missing source loop flag
+11092767,,,,CAI T or E,CAI difficulty outside T/E
+11092779,,,,Confirmed mapped route type,missing source loop flag
+11092791,,,,Confirmed mapped route type,missing source loop flag
+11092816,,,,Confirmed mapped route type,missing source loop flag
+11092843,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+11092857,,,,Confirmed mapped route type,missing source loop flag
+11092859,,,,Confirmed mapped route type,missing source loop flag
+11092866,,,,Confirmed mapped route type,missing source loop flag
+11092873,,,,Confirmed mapped route type,missing source loop flag
+11092908,,,,Confirmed mapped route type,missing source loop flag
+11092923,,,,Confirmed mapped route type,missing source loop flag
+11093888,,,,Confirmed mapped route type,missing source loop flag
+11095576,,,,Confirmed mapped route type,missing source loop flag
+11118020,,,,Confirmed mapped route type,missing source loop flag
+11118021,,,,Confirmed mapped route type,missing source loop flag
+11118107,,,,Confirmed mapped route type,missing source loop flag
+11118108,,,,Confirmed mapped route type,missing source loop flag
+11118247,,,,Confirmed mapped route type,missing source loop flag
+11118267,,,,Confirmed mapped route type,missing source loop flag
+1113051,,,,Confirmed mapped route type,missing source loop flag
+1113052,,,,Confirmed mapped route type,missing source loop flag
+11130752,,,,Confirmed mapped route type,missing source loop flag
+11130757,,,,Confirmed mapped route type,missing source loop flag
+11141963,,,,Confirmed mapped route type,missing source loop flag
+11144042,,,,CAI T or E,CAI difficulty outside T/E
+11163207,out-and-back,2.8,164,Documented trailhead,no corroborated trailhead in saved evidence
+11179829,,,,CAI T or E,CAI difficulty outside T/E
+11183624,out-and-back,3.2,166,Documented trailhead,no corroborated trailhead in saved evidence
+11204151,,,,Confirmed mapped route type,missing source loop flag
+11205863,,,,Confirmed mapped route type,missing source loop flag
+11211655,,,,Confirmed mapped route type,missing source loop flag
+11211657,,,,Confirmed mapped route type,missing source loop flag
+11214143,,,,Confirmed mapped route type,missing source loop flag
+1124059,,,,Confirmed mapped route type,missing source loop flag
+11243020,,,,Confirmed mapped route type,missing source loop flag
+1124486,,,,Confirmed mapped route type,missing source loop flag
+11251881,,,,Confirmed mapped route type,missing source loop flag
+11319518,,,,Confirmed mapped route type,missing source loop flag
+11319527,,,,Confirmed mapped route type,missing source loop flag
+11319542,,,,Confirmed mapped route type,missing source loop flag
+11322216,,,,Confirmed mapped route type,missing source loop flag
+1135760,,,,Confirmed mapped route type,missing source loop flag
+1135806,out-and-back,11.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+1136064,loop,7.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+11483741,,,,Confirmed mapped route type,missing source loop flag
+11484250,,,,CAI T or E,CAI difficulty outside T/E
+11495771,,,,Confirmed mapped route type,missing source loop flag
+11572456,out-and-back,4.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+11578386,,,,CAI T or E,CAI difficulty outside T/E
+11579789,,,,Confirmed mapped route type,missing source loop flag
+11596145,out-and-back,2.2,258,Documented trailhead,no corroborated trailhead in saved evidence
+11599477,out-and-back,3.2,148,Documented trailhead,no corroborated trailhead in saved evidence
+11599478,out-and-back,3.0,194,Documented trailhead,no corroborated trailhead in saved evidence
+11599479,out-and-back,3.4,136,Documented trailhead,no corroborated trailhead in saved evidence
+11608065,out-and-back,0.8,17,Documented trailhead,no corroborated trailhead in saved evidence
+11608066,out-and-back,1.8,133,Documented trailhead,no corroborated trailhead in saved evidence
+11608067,out-and-back,6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+11611257,out-and-back,3.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+11611362,,,,Confirmed mapped route type,missing source loop flag
+11611667,,,,Confirmed mapped route type,missing source loop flag
+11611669,out-and-back,2,162,Documented trailhead,no corroborated trailhead in saved evidence
+11638163,,,,Confirmed mapped route type,missing source loop flag
+11638213,,,,Confirmed mapped route type,missing source loop flag
+11650518,out-and-back,5.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+11651121,,,,CAI T or E,CAI difficulty outside T/E
+11652062,out-and-back,3.4,277,Documented trailhead,no corroborated trailhead in saved evidence
+11660985,,,,Confirmed mapped route type,missing source loop flag
+11661007,,,,Confirmed mapped route type,missing source loop flag
+11661077,,,,Confirmed mapped route type,missing source loop flag
+11663834,,,,Confirmed mapped route type,missing source loop flag
+11694300,,,,CAI T or E,CAI difficulty outside T/E
+11745837,out-and-back,1.6,109,Documented trailhead,no corroborated trailhead in saved evidence
+11751174,out-and-back,1.2,184,Documented trailhead,no corroborated trailhead in saved evidence
+11754446,,,,Confirmed mapped route type,missing source loop flag
+11764769,,,,CAI T or E,CAI difficulty outside T/E
+11770653,,,,CAI T or E,CAI difficulty outside T/E
+11784543,,,,CAI T or E,CAI difficulty outside T/E
+11784559,,,,Confirmed mapped route type,missing source loop flag
+11784567,,,,Confirmed mapped route type,missing source loop flag
+11784578,,,,Confirmed mapped route type,missing source loop flag
+11787475,,,,Confirmed mapped route type,missing source loop flag
+11787510,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+11787531,,,,Confirmed mapped route type,missing source loop flag
+11787549,,,,Confirmed mapped route type,missing source loop flag
+11787565,,,,Confirmed mapped route type,missing source loop flag
+11787611,,,,Confirmed mapped route type,missing source loop flag
+11811088,out-and-back,0.4,20,Documented trailhead,no corroborated trailhead in saved evidence
+11825934,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+11826028,,,,Confirmed mapped route type,missing source loop flag
+11891395,,,,Confirmed mapped route type,missing source loop flag
+11898926,,,,Confirmed mapped route type,missing source loop flag
+11898927,,,,Confirmed mapped route type,missing source loop flag
+11899844,,,,Confirmed mapped route type,missing source loop flag
+11963897,,,,Confirmed mapped route type,missing source loop flag
+11984809,,,,Confirmed mapped route type,missing source loop flag
+12036565,,,,Confirmed mapped route type,missing source loop flag
+12036576,,,,Confirmed mapped route type,missing source loop flag
+12078313,loop,9.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12078410,,,,Confirmed mapped route type,missing source loop flag
+12089551,,,,Confirmed mapped route type,missing source loop flag
+12108739,,,,Confirmed mapped route type,missing source loop flag
+12108740,,,,Confirmed mapped route type,missing source loop flag
+12108741,,,,Confirmed mapped route type,missing source loop flag
+12118994,,,,Confirmed mapped route type,missing source loop flag
+12128522,,,,Confirmed mapped route type,missing source loop flag
+12136723,,,,Confirmed mapped route type,missing source loop flag
+12138193,,,,Confirmed mapped route type,missing source loop flag
+12140691,,,,Confirmed mapped route type,missing source loop flag
+12144363,,,,Confirmed mapped route type,missing source loop flag
+12148488,,,,CAI T or E,CAI difficulty outside T/E
+12148544,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+12148610,,,,CAI T or E,CAI difficulty outside T/E
+12148648,,,,Confirmed mapped route type,missing source loop flag
+12148669,,,,Confirmed mapped route type,missing source loop flag
+12148776,,,,Confirmed mapped route type,missing source loop flag
+12148779,,,,Confirmed mapped route type,missing source loop flag
+12148788,,,,Confirmed mapped route type,missing source loop flag
+12148798,,,,Confirmed mapped route type,missing source loop flag
+12148817,,,,Confirmed mapped route type,missing source loop flag
+12151792,,,,Confirmed mapped route type,missing source loop flag
+12151860,,,,Confirmed mapped route type,missing source loop flag
+12151909,,,,Confirmed mapped route type,missing source loop flag
+12151973,,,,Confirmed mapped route type,missing source loop flag
+12152042,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+12207277,,,,Confirmed mapped route type,missing source loop flag
+12207301,,,,Confirmed mapped route type,missing source loop flag
+12211277,,,,Confirmed mapped route type,missing source loop flag
+12211278,,,,Confirmed mapped route type,missing source loop flag
+12211443,,,,Confirmed mapped route type,missing source loop flag
+12214935,,,,Confirmed mapped route type,missing source loop flag
+12214941,,,,Confirmed mapped route type,missing source loop flag
+12214986,,,,Confirmed mapped route type,missing source loop flag
+12214998,,,,Confirmed mapped route type,missing source loop flag
+12215485,,,,Confirmed mapped route type,missing source loop flag
+12218290,,,,Confirmed mapped route type,missing source loop flag
+12218501,,,,Confirmed mapped route type,missing source loop flag
+12219163,,,,Confirmed mapped route type,missing source loop flag
+12219466,,,,Confirmed mapped route type,missing source loop flag
+12219888,,,,Confirmed mapped route type,missing source loop flag
+12221947,,,,Confirmed mapped route type,missing source loop flag
+12222144,,,,Confirmed mapped route type,missing source loop flag
+12222179,,,,Confirmed mapped route type,missing source loop flag
+12222247,,,,Confirmed mapped route type,missing source loop flag
+12222301,,,,Confirmed mapped route type,missing source loop flag
+12222714,,,,Confirmed mapped route type,missing source loop flag
+12222777,,,,Confirmed mapped route type,missing source loop flag
+12222955,,,,Confirmed mapped route type,missing source loop flag
+12225846,,,,Confirmed mapped route type,missing source loop flag
+12246034,,,,Confirmed mapped route type,missing source loop flag
+12246064,,,,Confirmed mapped route type,missing source loop flag
+12246126,,,,Confirmed mapped route type,missing source loop flag
+12246156,,,,Confirmed mapped route type,missing source loop flag
+12246163,,,,Confirmed mapped route type,missing source loop flag
+12246192,,,,Confirmed mapped route type,missing source loop flag
+12246282,,,,Confirmed mapped route type,missing source loop flag
+12246828,,,,Confirmed mapped route type,missing source loop flag
+12246846,,,,Confirmed mapped route type,missing source loop flag
+12246854,,,,Confirmed mapped route type,missing source loop flag
+12246987,,,,Confirmed mapped route type,missing source loop flag
+12247025,,,,Confirmed mapped route type,missing source loop flag
+12247035,,,,Confirmed mapped route type,missing source loop flag
+12247070,loop,10.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12247074,out-and-back,1.6,105,Documented trailhead,mapped ridge junction has documented foot access only
+12249861,,,,Confirmed mapped route type,missing source loop flag
+12249926,,,,CAI T or E,CAI difficulty outside T/E
+12249947,,,,Confirmed mapped route type,missing source loop flag
+12249962,,,,Confirmed mapped route type,missing source loop flag
+12250052,,,,Confirmed mapped route type,missing source loop flag
+12250091,,,,Confirmed mapped route type,missing source loop flag
+12250119,,,,Confirmed mapped route type,missing source loop flag
+12252595,,,,Confirmed mapped route type,missing source loop flag
+12252682,,,,Confirmed mapped route type,missing source loop flag
+12252694,,,,Confirmed mapped route type,missing source loop flag
+12252749,loop,3.6,275,Car route at most 25 km,saved car route exceeds road limit
+12252777,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+12252789,,,,Confirmed mapped route type,missing source loop flag
+12252843,,,,Confirmed mapped route type,missing source loop flag
+12252976,,,,Confirmed mapped route type,missing source loop flag
+12252987,,,,Confirmed mapped route type,missing source loop flag
+12253083,,,,Confirmed mapped route type,missing source loop flag
+12253138,,,,Confirmed mapped route type,missing source loop flag
+12253221,,,,Confirmed mapped route type,missing source loop flag
+12255180,,,,Confirmed mapped route type,missing source loop flag
+12255236,,,,Confirmed mapped route type,missing source loop flag
+12255257,,,,Confirmed mapped route type,missing source loop flag
+12255307,,,,Confirmed mapped route type,missing source loop flag
+12255790,,,,Confirmed mapped route type,missing source loop flag
+12255817,,,,Confirmed mapped route type,missing source loop flag
+12256373,,,,Confirmed mapped route type,missing source loop flag
+12256491,,,,Confirmed mapped route type,missing source loop flag
+12256529,,,,Confirmed mapped route type,missing source loop flag
+12263409,,,,Confirmed mapped route type,missing source loop flag
+12264363,,,,Confirmed mapped route type,missing source loop flag
+12271868,,,,Confirmed mapped route type,missing source loop flag
+12271897,,,,Confirmed mapped route type,missing source loop flag
+12271920,,,,Confirmed mapped route type,missing source loop flag
+12271964,,,,Confirmed mapped route type,missing source loop flag
+12272017,,,,Confirmed mapped route type,missing source loop flag
+12275702,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+12275732,,,,Confirmed mapped route type,missing source loop flag
+12275784,,,,Confirmed mapped route type,missing source loop flag
+12275862,,,,Confirmed mapped route type,missing source loop flag
+12275909,,,,Confirmed mapped route type,missing source loop flag
+12279314,,,,Confirmed mapped route type,missing source loop flag
+12279970,,,,CAI T or E,CAI difficulty outside T/E
+12280027,,,,Confirmed mapped route type,missing source loop flag
+12280079,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+12280108,,,,Confirmed mapped route type,missing source loop flag
+12280283,,,,Confirmed mapped route type,missing source loop flag
+12280544,,,,CAI T or E,CAI difficulty outside T/E
+12281072,,,,Confirmed mapped route type,missing source loop flag
+12281078,,,,Confirmed mapped route type,missing source loop flag
+12281223,,,,Confirmed mapped route type,missing source loop flag
+12281382,,,,Confirmed mapped route type,missing source loop flag
+12281395,,,,Confirmed mapped route type,missing source loop flag
+12282728,,,,CAI T or E,CAI difficulty outside T/E
+12282730,,,,Confirmed mapped route type,missing source loop flag
+12282961,,,,Confirmed mapped route type,missing source loop flag
+12286392,,,,Confirmed mapped route type,missing source loop flag
+12286596,,,,Confirmed mapped route type,missing source loop flag
+12286640,,,,Confirmed mapped route type,missing source loop flag
+12286677,,,,Confirmed mapped route type,missing source loop flag
+12286728,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+12286824,,,,Confirmed mapped route type,missing source loop flag
+12286826,,,,Confirmed mapped route type,missing source loop flag
+12286843,,,,Confirmed mapped route type,missing source loop flag
+12286917,,,,Confirmed mapped route type,missing source loop flag
+12286981,,,,Confirmed mapped route type,missing source loop flag
+12287378,,,,Confirmed mapped route type,missing source loop flag
+12287393,,,,Confirmed mapped route type,missing source loop flag
+12287442,,,,Confirmed mapped route type,missing source loop flag
+12287503,,,,Confirmed mapped route type,missing source loop flag
+12287508,,,,Confirmed mapped route type,missing source loop flag
+12291544,,,,Confirmed mapped route type,missing source loop flag
+12291768,,,,Confirmed mapped route type,missing source loop flag
+12295945,,,,Confirmed mapped route type,missing source loop flag
+12296145,,,,CAI T or E,CAI difficulty outside T/E
+12296378,,,,Confirmed mapped route type,missing source loop flag
+12296451,,,,Confirmed mapped route type,missing source loop flag
+12296486,,,,CAI T or E,CAI difficulty outside T/E
+12296493,,,,Confirmed mapped route type,missing source loop flag
+12296545,,,,Confirmed mapped route type,missing source loop flag
+12296568,,,,Confirmed mapped route type,missing source loop flag
+12296582,,,,Confirmed mapped route type,missing source loop flag
+12296659,,,,Confirmed mapped route type,missing source loop flag
+12296669,,,,Confirmed mapped route type,missing source loop flag
+12299412,,,,Confirmed mapped route type,missing source loop flag
+12299458,,,,Confirmed mapped route type,missing source loop flag
+12299544,loop,9.9,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12300843,,,,Confirmed mapped route type,missing source loop flag
+12416727,out-and-back,8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12432127,,,,Confirmed mapped route type,missing source loop flag
+12483716,,,,Confirmed mapped route type,disconnected trace at stored vertices
+12483859,,,,Confirmed mapped route type,missing source loop flag
+12483865,,,,Confirmed mapped route type,missing source loop flag
+12484033,,,,Confirmed mapped route type,missing source loop flag
+12484082,,,,Confirmed mapped route type,missing source loop flag
+12487160,,,,Confirmed mapped route type,missing source loop flag
+12496778,loop,3.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12496797,,,,Confirmed mapped route type,missing source loop flag
+12496803,,,,Confirmed mapped route type,missing source loop flag
+12498370,,,,Confirmed mapped route type,missing source loop flag
+12498407,,,,Confirmed mapped route type,missing source loop flag
+12498413,,,,Confirmed mapped route type,missing source loop flag
+12498414,,,,Confirmed mapped route type,missing source loop flag
+12498484,,,,Confirmed mapped route type,missing source loop flag
+12498524,,,,Confirmed mapped route type,missing source loop flag
+12498974,,,,Confirmed mapped route type,missing source loop flag
+12504707,,,,Confirmed mapped route type,missing source loop flag
+12505805,,,,Confirmed mapped route type,missing source loop flag
+12541751,,,,Confirmed mapped route type,missing source loop flag
+12574227,,,,Confirmed mapped route type,missing source loop flag
+12586589,,,,Confirmed mapped route type,missing source loop flag
+12586590,,,,Confirmed mapped route type,missing source loop flag
+12599871,out-and-back,4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12636876,,,,Confirmed mapped route type,missing source loop flag
+12650458,,,,Confirmed mapped route type,missing source loop flag
+12650459,,,,Confirmed mapped route type,missing source loop flag
+12742156,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12859199,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12865971,out-and-back,4.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12868824,,,,CAI T or E,CAI difficulty outside T/E
+12869919,,,,Confirmed mapped route type,missing source loop flag
+12871897,,,,Confirmed mapped route type,missing source loop flag
+12873448,,,,Confirmed mapped route type,missing source loop flag
+12873941,out-and-back,2.4,259,Documented trailhead,no corroborated trailhead in saved evidence
+12884107,out-and-back,5.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+12900130,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+12900249,,,,Confirmed mapped route type,missing source loop flag
+12921779,,,,Confirmed mapped route type,missing source loop flag
+12950612,out-and-back,2.2,250,Documented trailhead,no corroborated trailhead in saved evidence
+12992913,,,,Confirmed mapped route type,disconnected trace at stored vertices
+13022762,,,,Confirmed mapped route type,missing source loop flag
+13055931,out-and-back,0.8,69,Documented trailhead,no corroborated trailhead in saved evidence
+13101066,,,,Confirmed mapped route type,missing source loop flag
+13111437,,,,Confirmed mapped route type,missing source loop flag
+13111477,,,,Confirmed mapped route type,missing source loop flag
+13112196,,,,Confirmed mapped route type,missing source loop flag
+13400530,,,,Confirmed mapped route type,missing source loop flag
+13401595,,,,Confirmed mapped route type,missing source loop flag
+13401607,,,,Confirmed mapped route type,missing source loop flag
+13401849,,,,Confirmed mapped route type,missing source loop flag
+13664141,,,,Confirmed mapped route type,missing source loop flag
+13664662,,,,Confirmed mapped route type,missing source loop flag
+13664663,,,,Confirmed mapped route type,missing source loop flag
+13714582,,,,Confirmed mapped route type,missing source loop flag
+13731910,out-and-back,10,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+13758369,,,,CAI T or E,CAI difficulty outside T/E
+13899706,,,,Confirmed mapped route type,disconnected trace at stored vertices
+13913673,out-and-back,4.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+13985152,,,,Confirmed mapped route type,missing source loop flag
+13985433,,,,Confirmed mapped route type,missing source loop flag
+13995144,,,,Confirmed mapped route type,missing source loop flag
+13997718,,,,Confirmed mapped route type,missing source loop flag
+13998668,,,,Confirmed mapped route type,missing source loop flag
+14001264,,,,Confirmed mapped route type,missing source loop flag
+14006524,,,,Confirmed mapped route type,missing source loop flag
+14006946,,,,Confirmed mapped route type,missing source loop flag
+14047739,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+14062099,,,,Confirmed mapped route type,missing source loop flag
+14062100,,,,Confirmed mapped route type,missing source loop flag
+14062101,,,,Confirmed mapped route type,missing source loop flag
+14062102,,,,Confirmed mapped route type,missing source loop flag
+14078441,,,,Confirmed mapped route type,missing source loop flag
+14082723,,,,Confirmed mapped route type,missing source loop flag
+14104670,,,,Confirmed mapped route type,missing source loop flag
+14104772,,,,Confirmed mapped route type,missing source loop flag
+14104778,,,,Confirmed mapped route type,missing source loop flag
+14104812,,,,Confirmed mapped route type,missing source loop flag
+14106002,,,,Confirmed mapped route type,missing source loop flag
+14115517,,,,Confirmed mapped route type,missing source loop flag
+14115961,,,,Confirmed mapped route type,missing source loop flag
+14116106,,,,Confirmed mapped route type,missing source loop flag
+14136690,,,,Confirmed mapped route type,missing source loop flag
+14162814,,,,Confirmed mapped route type,missing source loop flag
+14163404,,,,Confirmed mapped route type,missing source loop flag
+14165601,,,,Confirmed mapped route type,missing source loop flag
+14166035,,,,Confirmed mapped route type,missing source loop flag
+14169843,,,,Confirmed mapped route type,missing source loop flag
+14178909,,,,Confirmed mapped route type,missing source loop flag
+14181979,,,,Confirmed mapped route type,missing source loop flag
+14187224,,,,Confirmed mapped route type,missing source loop flag
+14188647,,,,Confirmed mapped route type,missing source loop flag
+14191649,,,,Confirmed mapped route type,missing source loop flag
+14195353,,,,Confirmed mapped route type,missing source loop flag
+14197477,loop,2.1,210,Documented trailhead,no corroborated trailhead in saved evidence
+14207468,,,,Confirmed mapped route type,missing source loop flag
+14215430,,,,Confirmed mapped route type,missing source loop flag
+14227875,,,,Confirmed mapped route type,missing source loop flag
+14228020,,,,Confirmed mapped route type,missing source loop flag
+14231575,,,,Confirmed mapped route type,missing source loop flag
+14235109,,,,Confirmed mapped route type,missing source loop flag
+14237778,,,,Confirmed mapped route type,missing source loop flag
+14241221,,,,Confirmed mapped route type,missing source loop flag
+14243436,,,,Confirmed mapped route type,missing source loop flag
+14251957,,,,Confirmed mapped route type,missing source loop flag
+14262098,,,,Confirmed mapped route type,missing source loop flag
+14309956,,,,Confirmed mapped route type,missing source loop flag
+14312930,,,,Confirmed mapped route type,missing source loop flag
+14313334,,,,Confirmed mapped route type,missing source loop flag
+14313335,,,,Confirmed mapped route type,missing source loop flag
+14315165,,,,Confirmed mapped route type,missing source loop flag
+14315626,,,,Confirmed mapped route type,missing source loop flag
+14315770,,,,CAI T or E,CAI difficulty outside T/E
+14315788,,,,Confirmed mapped route type,missing source loop flag
+14323937,,,,Confirmed mapped route type,missing source loop flag
+14325616,,,,Confirmed mapped route type,missing source loop flag
+14328786,,,,Confirmed mapped route type,missing source loop flag
+14331047,,,,Confirmed mapped route type,missing source loop flag
+14334390,,,,Confirmed mapped route type,missing source loop flag
+14336243,,,,Confirmed mapped route type,missing source loop flag
+14337096,,,,Confirmed mapped route type,missing source loop flag
+14337117,,,,Confirmed mapped route type,missing source loop flag
+14344383,,,,Confirmed mapped route type,missing source loop flag
+14349415,,,,Confirmed mapped route type,missing source loop flag
+14349449,,,,Confirmed mapped route type,missing source loop flag
+14349463,,,,Confirmed mapped route type,missing source loop flag
+14349466,,,,Confirmed mapped route type,missing source loop flag
+14349493,,,,Confirmed mapped route type,missing source loop flag
+14364456,,,,Confirmed mapped route type,missing source loop flag
+14364491,,,,Confirmed mapped route type,missing source loop flag
+14373379,,,,Confirmed mapped route type,missing source loop flag
+14373408,,,,Confirmed mapped route type,missing source loop flag
+14382604,,,,Confirmed mapped route type,missing source loop flag
+14383060,,,,Confirmed mapped route type,missing source loop flag
+14384900,,,,Confirmed mapped route type,missing source loop flag
+14385732,,,,Confirmed mapped route type,missing source loop flag
+14389112,,,,Confirmed mapped route type,missing source loop flag
+14389114,,,,Confirmed mapped route type,missing source loop flag
+14389115,,,,Confirmed mapped route type,missing source loop flag
+14389131,,,,Confirmed mapped route type,missing source loop flag
+14389132,,,,Confirmed mapped route type,missing source loop flag
+14389133,,,,Confirmed mapped route type,missing source loop flag
+14389134,,,,Confirmed mapped route type,missing source loop flag
+14389135,,,,Confirmed mapped route type,missing source loop flag
+14389136,,,,Confirmed mapped route type,missing source loop flag
+14389137,,,,Confirmed mapped route type,missing source loop flag
+14389138,,,,Confirmed mapped route type,missing source loop flag
+14389139,,,,Confirmed mapped route type,missing source loop flag
+14389140,,,,Confirmed mapped route type,missing source loop flag
+14392695,,,,Confirmed mapped route type,missing source loop flag
+14396090,,,,Confirmed mapped route type,missing source loop flag
+14396813,,,,Confirmed mapped route type,missing source loop flag
+14400133,,,,Confirmed mapped route type,missing source loop flag
+14400135,,,,Confirmed mapped route type,missing source loop flag
+14402474,,,,Confirmed mapped route type,missing source loop flag
+14403239,,,,Confirmed mapped route type,missing source loop flag
+14405793,,,,Confirmed mapped route type,missing source loop flag
+14413646,,,,Confirmed mapped route type,missing source loop flag
+14423545,,,,Confirmed mapped route type,missing source loop flag
+14424338,,,,Confirmed mapped route type,missing source loop flag
+14424948,,,,Confirmed mapped route type,missing source loop flag
+14428302,,,,Confirmed mapped route type,missing source loop flag
+14428952,,,,Confirmed mapped route type,missing source loop flag
+14429099,,,,Confirmed mapped route type,missing source loop flag
+14429199,,,,Confirmed mapped route type,missing source loop flag
+14431473,,,,Confirmed mapped route type,missing source loop flag
+14431975,,,,Confirmed mapped route type,missing source loop flag
+14432166,,,,Confirmed mapped route type,missing source loop flag
+14434193,,,,Confirmed mapped route type,missing source loop flag
+14442140,,,,Confirmed mapped route type,missing source loop flag
+14442228,,,,Confirmed mapped route type,missing source loop flag
+14448538,,,,Confirmed mapped route type,missing source loop flag
+14449591,,,,Confirmed mapped route type,missing source loop flag
+14449629,,,,Confirmed mapped route type,missing source loop flag
+14450131,,,,CAI T or E,CAI difficulty outside T/E
+14450417,,,,Confirmed mapped route type,missing source loop flag
+14450428,,,,Confirmed mapped route type,missing source loop flag
+14450492,,,,Confirmed mapped route type,missing source loop flag
+14450498,,,,Confirmed mapped route type,missing source loop flag
+14450506,,,,Confirmed mapped route type,missing source loop flag
+14452376,,,,Confirmed mapped route type,missing source loop flag
+14452410,,,,Confirmed mapped route type,missing source loop flag
+14452421,,,,Confirmed mapped route type,missing source loop flag
+14452447,,,,Confirmed mapped route type,missing source loop flag
+14452502,,,,Confirmed mapped route type,missing source loop flag
+14453398,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+14454743,,,,Confirmed mapped route type,missing source loop flag
+14455459,,,,Confirmed mapped route type,missing source loop flag
+14455513,,,,Confirmed mapped route type,missing source loop flag
+14455528,,,,Confirmed mapped route type,missing source loop flag
+14455623,,,,Confirmed mapped route type,missing source loop flag
+14458952,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+14459250,,,,Confirmed mapped route type,missing source loop flag
+14460561,,,,Confirmed mapped route type,missing source loop flag
+14462527,,,,Confirmed mapped route type,missing source loop flag
+14465933,,,,Confirmed mapped route type,missing source loop flag
+14465979,,,,Confirmed mapped route type,missing source loop flag
+14466042,,,,Confirmed mapped route type,missing source loop flag
+14467146,,,,Confirmed mapped route type,missing source loop flag
+14467150,,,,Confirmed mapped route type,missing source loop flag
+14467160,,,,Confirmed mapped route type,missing source loop flag
+14467202,,,,Confirmed mapped route type,missing source loop flag
+14468092,,,,Confirmed mapped route type,missing source loop flag
+14468113,,,,Confirmed mapped route type,missing source loop flag
+14479944,,,,Confirmed mapped route type,missing source loop flag
+14485991,,,,Confirmed mapped route type,missing source loop flag
+14511582,,,,Confirmed mapped route type,missing source loop flag
+14512107,,,,Confirmed mapped route type,missing source loop flag
+14512530,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+14515435,,,,Confirmed mapped route type,missing source loop flag
+14515895,,,,Confirmed mapped route type,missing source loop flag
+14524849,,,,Confirmed mapped route type,missing source loop flag
+14537611,,,,Confirmed mapped route type,missing source loop flag
+14541222,,,,Confirmed mapped route type,missing source loop flag
+14542285,,,,Confirmed mapped route type,missing source loop flag
+14563880,,,,Confirmed mapped route type,missing source loop flag
+14595309,,,,Confirmed mapped route type,missing source loop flag
+14597884,,,,Confirmed mapped route type,missing source loop flag
+14597893,,,,Confirmed mapped route type,missing source loop flag
+14597940,,,,CAI T or E,CAI difficulty outside T/E
+14597941,,,,Confirmed mapped route type,missing source loop flag
+14597980,,,,CAI T or E,CAI difficulty outside T/E
+14597989,,,,Confirmed mapped route type,missing source loop flag
+14597997,,,,Confirmed mapped route type,missing source loop flag
+14598293,,,,Confirmed mapped route type,missing source loop flag
+14598316,,,,Confirmed mapped route type,missing source loop flag
+14598336,,,,Confirmed mapped route type,missing source loop flag
+14598342,,,,Confirmed mapped route type,missing source loop flag
+14598352,,,,Confirmed mapped route type,missing source loop flag
+14598358,,,,Confirmed mapped route type,missing source loop flag
+14598382,,,,CAI T or E,CAI difficulty outside T/E
+14598404,,,,CAI T or E,CAI difficulty outside T/E
+14598443,,,,Confirmed mapped route type,missing source loop flag
+14598448,,,,Confirmed mapped route type,missing source loop flag
+14598449,,,,Confirmed mapped route type,missing source loop flag
+14598457,,,,CAI T or E,CAI difficulty outside T/E
+14598508,,,,Confirmed mapped route type,missing source loop flag
+14598519,,,,Confirmed mapped route type,missing source loop flag
+14598528,,,,Confirmed mapped route type,missing source loop flag
+14602099,,,,Confirmed mapped route type,missing source loop flag
+14606179,,,,Confirmed mapped route type,missing source loop flag
+14606690,,,,Confirmed mapped route type,missing source loop flag
+14608509,,,,Confirmed mapped route type,missing source loop flag
+14616228,,,,Confirmed mapped route type,missing source loop flag
+14634424,,,,Confirmed mapped route type,missing source loop flag
+14634452,,,,Confirmed mapped route type,missing source loop flag
+14634819,,,,Confirmed mapped route type,missing source loop flag
+14637613,,,,Confirmed mapped route type,missing source loop flag
+14647685,,,,Confirmed mapped route type,missing source loop flag
+14658669,,,,Confirmed mapped route type,missing source loop flag
+14664136,,,,Confirmed mapped route type,missing source loop flag
+14664145,,,,Confirmed mapped route type,missing source loop flag
+14664155,,,,Confirmed mapped route type,missing source loop flag
+14664168,,,,Confirmed mapped route type,missing source loop flag
+14664280,,,,Confirmed mapped route type,missing source loop flag
+14664283,,,,Confirmed mapped route type,missing source loop flag
+14664291,,,,Confirmed mapped route type,missing source loop flag
+14664364,,,,Confirmed mapped route type,missing source loop flag
+14664413,,,,Confirmed mapped route type,missing source loop flag
+14664436,,,,Confirmed mapped route type,missing source loop flag
+14673159,,,,Confirmed mapped route type,missing source loop flag
+14673162,,,,Confirmed mapped route type,missing source loop flag
+14673229,,,,Confirmed mapped route type,missing source loop flag
+14673256,,,,Confirmed mapped route type,missing source loop flag
+14673261,,,,Confirmed mapped route type,missing source loop flag
+14674421,,,,Confirmed mapped route type,missing source loop flag
+14674536,,,,Confirmed mapped route type,missing source loop flag
+14674590,,,,Confirmed mapped route type,missing source loop flag
+14674617,,,,Confirmed mapped route type,missing source loop flag
+14674628,,,,Confirmed mapped route type,missing source loop flag
+14674638,,,,Confirmed mapped route type,missing source loop flag
+14713960,out-and-back,2.8,180,Documented trailhead,no corroborated trailhead in saved evidence
+14714044,,,,Confirmed mapped route type,missing source loop flag
+14714148,,,,Confirmed mapped route type,missing source loop flag
+14714192,loop,8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+14714218,,,,Confirmed mapped route type,missing source loop flag
+14714342,,,,Confirmed mapped route type,missing source loop flag
+14714364,,,,Confirmed mapped route type,missing source loop flag
+14714387,,,,Confirmed mapped route type,missing source loop flag
+14714389,,,,Confirmed mapped route type,missing source loop flag
+14714398,,,,Confirmed mapped route type,missing source loop flag
+14714406,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+14714438,loop,,,Usable whole-hike distance,missing or unusable mapped distance
+14714452,,,,Confirmed mapped route type,missing source loop flag
+14714453,,,,Confirmed mapped route type,missing source loop flag
+14714457,,,,Confirmed mapped route type,missing source loop flag
+14733682,,,,Confirmed mapped route type,missing source loop flag
+14745222,,,,Confirmed mapped route type,missing source loop flag
+14746638,,,,Confirmed mapped route type,missing source loop flag
+14759302,,,,Confirmed mapped route type,missing source loop flag
+14910650,,,,Confirmed mapped route type,missing source loop flag
+14924392,,,,Confirmed mapped route type,missing source loop flag
+14925598,,,,Confirmed mapped route type,missing source loop flag
+14931036,,,,Confirmed mapped route type,missing source loop flag
+14931054,out-and-back,0.6,59,Documented trailhead,no corroborated trailhead in saved evidence
+14942262,,,,Confirmed mapped route type,missing source loop flag
+14942597,,,,Confirmed mapped route type,missing source loop flag
+14942601,,,,Confirmed mapped route type,missing source loop flag
+14942617,,,,Confirmed mapped route type,missing source loop flag
+14942656,,,,Confirmed mapped route type,missing source loop flag
+14942662,,,,Confirmed mapped route type,missing source loop flag
+14942717,,,,Confirmed mapped route type,missing source loop flag
+14942742,,,,Confirmed mapped route type,missing source loop flag
+14942766,,,,Confirmed mapped route type,missing source loop flag
+14954943,,,,CAI T or E,CAI difficulty outside T/E
+14958143,out-and-back,8.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+14964444,,,,CAI T or E,CAI difficulty outside T/E
+14974270,,,,CAI T or E,CAI difficulty outside T/E
+14983743,out-and-back,6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+14983815,out-and-back,38.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+14984185,loop,15.828,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+14987255,out-and-back,1.2,47,Documented trailhead,no corroborated trailhead in saved evidence
+14989183,,,,Confirmed mapped route type,missing source loop flag
+14990144,,,,Confirmed mapped route type,missing source loop flag
+14990162,,,,Confirmed mapped route type,missing source loop flag
+14990169,,,,Confirmed mapped route type,missing source loop flag
+14990179,out-and-back,22.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+14995885,loop,1.7,162,Documented trailhead,no corroborated trailhead in saved evidence
+14996383,,,,CAI T or E,CAI difficulty outside T/E
+14999725,out-and-back,4.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+14999941,out-and-back,4.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15003355,,,,CAI T or E,CAI difficulty outside T/E
+15003444,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+15003568,out-and-back,14.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15003600,out-and-back,8.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15005016,,,,CAI T or E,CAI difficulty outside T/E
+15005063,out-and-back,19.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15005912,,,,Confirmed mapped route type,missing source loop flag
+15006194,,,,Confirmed mapped route type,missing source loop flag
+15006557,out-and-back,39.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15009368,out-and-back,11.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15009416,out-and-back,13.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15009456,out-and-back,10.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15012904,,,,Confirmed mapped route type,missing source loop flag
+15015571,,,,Confirmed mapped route type,missing source loop flag
+15022209,,,,Confirmed mapped route type,missing source loop flag
+15025933,out-and-back,5.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15026218,out-and-back,16,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15030303,,,,CAI T or E,CAI difficulty outside T/E
+15030816,out-and-back,3.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15031075,,,,CAI T or E,CAI difficulty outside T/E
+15035161,out-and-back,10,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15035334,,,,CAI T or E,CAI difficulty outside T/E
+15035605,out-and-back,16.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15038776,out-and-back,2.2,230,Documented trailhead,no corroborated trailhead in saved evidence
+15038789,out-and-back,3.2,363,Documented trailhead,no corroborated trailhead in saved evidence
+15039102,out-and-back,1.8,128,Documented trailhead,no corroborated trailhead in saved evidence
+15044943,,,,CAI T or E,CAI difficulty outside T/E
+15045087,,,,CAI T or E,CAI difficulty outside T/E
+15045460,,,,Confirmed mapped route type,missing source loop flag
+15047729,,,,Confirmed mapped route type,missing source loop flag
+15047738,,,,Confirmed mapped route type,missing source loop flag
+15052937,,,,CAI T or E,CAI difficulty outside T/E
+15052988,,,,CAI T or E,CAI difficulty outside T/E
+15057380,,,,CAI T or E,CAI difficulty outside T/E
+15060436,,,,Confirmed mapped route type,missing source loop flag
+15061714,,,,CAI T or E,CAI difficulty outside T/E
+15061833,out-and-back,20.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15061916,,,,CAI T or E,CAI difficulty outside T/E
+15063695,,,,CAI T or E,CAI difficulty outside T/E
+15065001,out-and-back,7.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15065933,out-and-back,2.4,325,Documented trailhead,no corroborated trailhead in saved evidence
+15066168,out-and-back,4.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15066556,,,,Confirmed mapped route type,missing source loop flag
+15084123,out-and-back,10,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15112029,,,,Confirmed mapped route type,disconnected trace at stored vertices
+15328279,,,,Confirmed mapped route type,missing source loop flag
+15332386,,,,Confirmed mapped route type,missing source loop flag
+15341793,,,,Confirmed mapped route type,missing source loop flag
+15342469,,,,Confirmed mapped route type,missing source loop flag
+1554624,,,,Confirmed mapped route type,missing source loop flag
+15550598,,,,Confirmed mapped route type,missing source loop flag
+15550825,,,,Confirmed mapped route type,missing source loop flag
+15551744,,,,Confirmed mapped route type,missing source loop flag
+15555461,,,,Confirmed mapped route type,missing source loop flag
+15582905,,,,Confirmed mapped route type,missing source loop flag
+15584049,,,,Confirmed mapped route type,missing source loop flag
+15589479,,,,Confirmed mapped route type,missing source loop flag
+15598792,,,,Confirmed mapped route type,missing source loop flag
+15599964,,,,Confirmed mapped route type,missing source loop flag
+15601032,out-and-back,3.2,340,Documented trailhead,no corroborated trailhead in saved evidence
+15602221,,,,Confirmed mapped route type,missing source loop flag
+15603169,out-and-back,8.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15628294,out-and-back,10.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+15628958,,,,Confirmed mapped route type,missing source loop flag
+15634160,out-and-back,1.8,137,Documented trailhead,no corroborated trailhead in saved evidence
+15634188,out-and-back,2,233,Documented trailhead,no corroborated trailhead in saved evidence
+15634217,out-and-back,2.4,161,Documented trailhead,no corroborated trailhead in saved evidence
+15659723,out-and-back,1.6,170,Documented trailhead,no corroborated trailhead in saved evidence
+15659755,,,,CAI T or E,CAI difficulty outside T/E
+15667534,,,,Confirmed mapped route type,missing source loop flag
+15689647,,,,Confirmed mapped route type,missing source loop flag
+15713902,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+15762569,out-and-back,1.8,53,Documented trailhead,no corroborated trailhead in saved evidence
+15770587,,,,CAI T or E,CAI difficulty outside T/E
+15780596,,,,Confirmed mapped route type,missing source loop flag
+15780867,,,,Confirmed mapped route type,missing source loop flag
+15780893,,,,Confirmed mapped route type,missing source loop flag
+15801810,,,,Confirmed mapped route type,missing source loop flag
+15831835,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+15843314,loop,2.7,143,Documented trailhead,no corroborated trailhead in saved evidence
+15876746,,,,Confirmed mapped route type,missing source loop flag
+16064912,,,,CAI T or E,CAI difficulty outside T/E
+16093929,,,,CAI T or E,CAI difficulty outside T/E
+16093930,,,,CAI T or E,CAI difficulty outside T/E
+16130444,,,,Confirmed mapped route type,missing source loop flag
+1628554,,,,CAI T or E,CAI difficulty outside T/E
+1639749,,,,Confirmed mapped route type,missing source loop flag
+16430710,,,,Confirmed mapped route type,missing source loop flag
+16478964,,,,Confirmed mapped route type,missing source loop flag
+1653046,,,,Confirmed mapped route type,missing source loop flag
+1662303,,,,Confirmed mapped route type,missing source loop flag
+16836515,,,,Confirmed mapped route type,missing source loop flag
+1713242,,,,CAI T or E,CAI difficulty outside T/E
+1723600,,,,Confirmed mapped route type,missing source loop flag
+1723601,,,,Confirmed mapped route type,missing source loop flag
+1729846,,,,Confirmed mapped route type,missing source loop flag
+17300902,,,,Confirmed mapped route type,missing source loop flag
+17387021,,,,Confirmed mapped route type,missing source loop flag
+17972080,,,,Confirmed mapped route type,missing source loop flag
+18210661,,,,Confirmed mapped route type,missing source loop flag
+1821209,,,,Confirmed mapped route type,missing source loop flag
+18259094,,,,Confirmed mapped route type,missing source loop flag
+18521810,,,,Confirmed mapped route type,missing source loop flag
+18628473,,,,Confirmed mapped route type,missing source loop flag
+18637173,,,,Confirmed mapped route type,missing source loop flag
+18647022,,,,Confirmed mapped route type,missing source loop flag
+18666973,,,,Confirmed mapped route type,missing source loop flag
+18670539,,,,Confirmed mapped route type,missing source loop flag
+18670560,,,,Confirmed mapped route type,missing source loop flag
+18676150,,,,Confirmed mapped route type,missing source loop flag
+18676318,,,,Confirmed mapped route type,missing source loop flag
+18676518,,,,Confirmed mapped route type,missing source loop flag
+18676833,,,,Confirmed mapped route type,missing source loop flag
+18676854,,,,Confirmed mapped route type,missing source loop flag
+18676866,,,,Confirmed mapped route type,missing source loop flag
+18873180,,,,Confirmed mapped route type,missing source loop flag
+18878759,,,,Confirmed mapped route type,missing source loop flag
+19013237,,,,Confirmed mapped route type,missing source loop flag
+19124961,,,,Confirmed mapped route type,missing source loop flag
+19130940,,,,Confirmed mapped route type,missing source loop flag
+19131179,,,,Confirmed mapped route type,missing source loop flag
+19164050,,,,Confirmed mapped route type,missing source loop flag
+19252924,,,,Confirmed mapped route type,missing source loop flag
+19506774,,,,Confirmed mapped route type,missing source loop flag
+19509180,,,,Confirmed mapped route type,missing source loop flag
+19509433,,,,Confirmed mapped route type,missing source loop flag
+19509714,,,,Confirmed mapped route type,missing source loop flag
+19509986,,,,Confirmed mapped route type,missing source loop flag
+19523633,,,,Confirmed mapped route type,missing source loop flag
+19523899,,,,Confirmed mapped route type,missing source loop flag
+19526282,,,,Confirmed mapped route type,missing source loop flag
+19526332,,,,Confirmed mapped route type,missing source loop flag
+19526543,,,,Confirmed mapped route type,missing source loop flag
+19526794,,,,Confirmed mapped route type,missing source loop flag
+19586004,,,,Confirmed mapped route type,missing source loop flag
+1963369,out-and-back,8.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+1963371,out-and-back,7.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+19653979,,,,Confirmed mapped route type,missing source loop flag
+19667666,,,,Confirmed mapped route type,missing source loop flag
+19667667,,,,Confirmed mapped route type,missing source loop flag
+19667668,,,,Confirmed mapped route type,missing source loop flag
+19690312,,,,Confirmed mapped route type,missing source loop flag
+19696678,,,,Confirmed mapped route type,missing source loop flag
+19792366,,,,Confirmed mapped route type,missing source loop flag
+19804363,,,,Confirmed mapped route type,missing source loop flag
+1991331,,,,Confirmed mapped route type,missing source loop flag
+19919614,,,,Confirmed mapped route type,missing source loop flag
+19920553,,,,Confirmed mapped route type,missing source loop flag
+19921245,,,,CAI T or E,CAI difficulty outside T/E
+19921956,,,,CAI T or E,CAI difficulty outside T/E
+19922017,,,,Confirmed mapped route type,missing source loop flag
+19923789,,,,Confirmed mapped route type,missing source loop flag
+1992468,,,,Confirmed mapped route type,missing source loop flag
+19925211,,,,Confirmed mapped route type,missing source loop flag
+19925215,,,,Confirmed mapped route type,missing source loop flag
+19925269,,,,CAI T or E,CAI difficulty outside T/E
+19926326,,,,Confirmed mapped route type,missing source loop flag
+19926388,,,,Confirmed mapped route type,missing source loop flag
+19927310,,,,Confirmed mapped route type,missing source loop flag
+19930911,,,,Confirmed mapped route type,missing source loop flag
+19930923,,,,Confirmed mapped route type,missing source loop flag
+19930999,,,,Confirmed mapped route type,missing source loop flag
+19931052,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+19931874,,,,Confirmed mapped route type,missing source loop flag
+19933137,,,,Confirmed mapped route type,missing source loop flag
+19933190,,,,Confirmed mapped route type,missing source loop flag
+19935716,,,,Confirmed mapped route type,missing source loop flag
+19935780,,,,Confirmed mapped route type,missing source loop flag
+19938496,,,,CAI T or E,CAI difficulty outside T/E
+19938535,,,,Confirmed mapped route type,missing source loop flag
+19939155,,,,Confirmed mapped route type,missing source loop flag
+19940357,,,,CAI T or E,CAI difficulty outside T/E
+19943003,,,,Confirmed mapped route type,missing source loop flag
+19954378,,,,Confirmed mapped route type,missing source loop flag
+19975956,,,,Confirmed mapped route type,missing source loop flag
+19977482,,,,Confirmed mapped route type,missing source loop flag
+19977506,,,,Confirmed mapped route type,missing source loop flag
+19979413,,,,Confirmed mapped route type,missing source loop flag
+19991781,,,,Confirmed mapped route type,missing source loop flag
+19995594,,,,Confirmed mapped route type,missing source loop flag
+19995944,,,,Confirmed mapped route type,missing source loop flag
+19995953,,,,Confirmed mapped route type,missing source loop flag
+19997028,,,,Confirmed mapped route type,missing source loop flag
+20000763,,,,Confirmed mapped route type,missing source loop flag
+20000765,,,,Confirmed mapped route type,missing source loop flag
+20012037,,,,Confirmed mapped route type,missing source loop flag
+20059465,,,,Confirmed mapped route type,missing source loop flag
+20111855,,,,Confirmed mapped route type,missing source loop flag
+20134020,,,,CAI T or E,CAI difficulty outside T/E
+20134250,,,,CAI T or E,CAI difficulty outside T/E
+20231869,,,,Confirmed mapped route type,missing source loop flag
+20247929,,,,Confirmed mapped route type,missing source loop flag
+20250951,,,,Confirmed mapped route type,missing source loop flag
+2092709,,,,Confirmed mapped route type,missing source loop flag
+2102854,,,,Confirmed mapped route type,missing source loop flag
+2102855,,,,Confirmed mapped route type,missing source loop flag
+2115552,,,,Confirmed mapped route type,missing source loop flag
+2128626,,,,Confirmed mapped route type,missing source loop flag
+2129159,,,,Confirmed mapped route type,missing source loop flag
+2131505,,,,Confirmed mapped route type,missing source loop flag
+2131561,,,,Confirmed mapped route type,missing source loop flag
+2132583,,,,Confirmed mapped route type,missing source loop flag
+2133450,loop,6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2135016,,,,Confirmed mapped route type,missing source loop flag
+2135227,,,,Confirmed mapped route type,missing source loop flag
+2135320,,,,Confirmed mapped route type,missing source loop flag
+2135387,,,,Confirmed mapped route type,missing source loop flag
+2135480,,,,Confirmed mapped route type,missing source loop flag
+2135574,,,,Confirmed mapped route type,missing source loop flag
+2137583,,,,Confirmed mapped route type,missing source loop flag
+2139328,,,,Confirmed mapped route type,missing source loop flag
+2139601,,,,Confirmed mapped route type,missing source loop flag
+2139789,,,,Confirmed mapped route type,missing source loop flag
+2141967,,,,Confirmed mapped route type,missing source loop flag
+2142688,,,,Confirmed mapped route type,missing source loop flag
+2143243,,,,Confirmed mapped route type,missing source loop flag
+2143297,,,,Confirmed mapped route type,missing source loop flag
+2143336,,,,Confirmed mapped route type,missing source loop flag
+2143357,,,,Confirmed mapped route type,missing source loop flag
+2143397,,,,Confirmed mapped route type,missing source loop flag
+2153642,,,,Confirmed mapped route type,missing source loop flag
+21745343,,,,Confirmed mapped route type,missing source loop flag
+2190234,,,,Confirmed mapped route type,missing source loop flag
+2203575,,,,Confirmed mapped route type,missing source loop flag
+2219267,,,,Confirmed mapped route type,missing source loop flag
+2222273,,,,Confirmed mapped route type,missing source loop flag
+2222515,,,,Confirmed mapped route type,missing source loop flag
+2238116,,,,Confirmed mapped route type,missing source loop flag
+2257328,,,,Confirmed mapped route type,missing source loop flag
+2257377,,,,Confirmed mapped route type,missing source loop flag
+2270322,,,,Confirmed mapped route type,missing source loop flag
+2346039,,,,Confirmed mapped route type,missing source loop flag
+2347228,,,,Confirmed mapped route type,missing source loop flag
+2348246,,,,Confirmed mapped route type,missing source loop flag
+2352226,,,,Confirmed mapped route type,missing source loop flag
+2352433,,,,Confirmed mapped route type,missing source loop flag
+2354283,,,,Confirmed mapped route type,missing source loop flag
+2362131,,,,Confirmed mapped route type,missing source loop flag
+2370069,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+2371382,loop,12.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2371418,loop,14.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2371428,,,,Confirmed mapped route type,missing source loop flag
+2379692,out-and-back,5.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2379717,out-and-back,10.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2380193,out-and-back,13.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2380200,out-and-back,4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2380201,out-and-back,12.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2381591,out-and-back,5.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2381592,out-and-back,9.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2381593,out-and-back,3.4,204,Documented trailhead,no corroborated trailhead in saved evidence
+2381594,out-and-back,2,166,Documented trailhead,no corroborated trailhead in saved evidence
+2381595,out-and-back,4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2381625,out-and-back,12,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2396484,loop,5.1,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2445085,out-and-back,16,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2445111,out-and-back,11.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2580995,out-and-back,12.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2583426,,,,CAI T or E,CAI difficulty outside T/E
+2587467,,,,Confirmed mapped route type,missing source loop flag
+2588920,,,,CAI T or E,CAI difficulty outside T/E
+2588933,,,,CAI T or E,CAI difficulty outside T/E
+2589334,,,,CAI T or E,CAI difficulty outside T/E
+2600246,out-and-back,5.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2600276,out-and-back,16.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2601223,out-and-back,8.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2603272,out-and-back,9.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2604268,,,,CAI T or E,CAI difficulty outside T/E
+2604635,out-and-back,8.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2611134,,,,Confirmed mapped route type,missing source loop flag
+2611219,,,,CAI T or E,CAI difficulty outside T/E
+2611237,,,,Confirmed mapped route type,missing source loop flag
+2612944,,,,Confirmed mapped route type,missing source loop flag
+2612972,,,,Confirmed mapped route type,missing source loop flag
+2612999,,,,CAI T or E,CAI difficulty outside T/E
+2613023,,,,Confirmed mapped route type,missing source loop flag
+2613166,,,,Confirmed mapped route type,missing source loop flag
+2613210,,,,CAI T or E,CAI difficulty outside T/E
+2615421,out-and-back,5.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2616868,,,,CAI T or E,CAI difficulty outside T/E
+2672882,out-and-back,7.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2705142,out-and-back,3.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2705143,,,,CAI T or E,CAI difficulty outside T/E
+2705149,out-and-back,9.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2705153,,,,CAI T or E,CAI difficulty outside T/E
+2705162,out-and-back,16.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2706062,,,,Confirmed mapped route type,trace does not establish an outbound path between two termini
+2706066,out-and-back,12.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2706074,out-and-back,7.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2706088,out-and-back,12.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2707130,out-and-back,11.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2707152,out-and-back,8.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2728966,out-and-back,32.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2827060,out-and-back,6.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2858263,,,,Confirmed mapped route type,missing source loop flag
+2858269,,,,Confirmed mapped route type,missing source loop flag
+2858277,,,,Confirmed mapped route type,missing source loop flag
+2858428,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+2858463,,,,Confirmed mapped route type,missing source loop flag
+2858472,,,,Confirmed mapped route type,missing source loop flag
+2858487,,,,Confirmed mapped route type,missing source loop flag
+2891569,,,,CAI T or E,CAI difficulty outside T/E
+2897782,out-and-back,11.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2898578,,,,Confirmed mapped route type,missing source loop flag
+2954723,out-and-back,2.6,209,Documented trailhead,no corroborated trailhead in saved evidence
+2954724,,,,CAI T or E,CAI difficulty outside T/E
+2954725,out-and-back,17.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2962068,out-and-back,7.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2962069,,,,CAI T or E,CAI difficulty outside T/E
+2962070,,,,CAI T or E,CAI difficulty outside T/E
+2962071,,,,CAI T or E,CAI difficulty outside T/E
+2962072,,,,CAI T or E,CAI difficulty outside T/E
+2962073,out-and-back,7.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2962074,out-and-back,2,168,Documented trailhead,no corroborated trailhead in saved evidence
+2962075,,,,Confirmed mapped route type,missing source loop flag
+2962097,out-and-back,34.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2985681,out-and-back,7.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+2985682,out-and-back,12.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3011147,,,,CAI T or E,CAI difficulty outside T/E
+3018128,,,,CAI T or E,CAI difficulty outside T/E
+3084819,,,,Confirmed mapped route type,missing source loop flag
+3126705,out-and-back,7.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3127353,,,,CAI T or E,CAI difficulty outside T/E
+3127359,,,,CAI T or E,CAI difficulty outside T/E
+3148163,out-and-back,5.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3153237,out-and-back,18,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3186023,out-and-back,7.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3193901,out-and-back,3.6,338,Documented trailhead,no corroborated trailhead in saved evidence
+3235952,out-and-back,17.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3236007,loop,11,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3237931,out-and-back,17.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3251264,out-and-back,15.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3271564,loop,2.7,140,Documented trailhead,no corroborated trailhead in saved evidence
+3277923,out-and-back,10,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3296774,out-and-back,12.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3319418,out-and-back,9.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3319492,out-and-back,6.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3323538,loop,3.4,215,Documented trailhead,no corroborated trailhead in saved evidence
+3324353,out-and-back,9.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3324374,loop,3.6,338,Documented trailhead,no corroborated trailhead in saved evidence
+3340415,,,,CAI T or E,CAI difficulty outside T/E
+3340437,,,,CAI T or E,CAI difficulty outside T/E
+3340438,,,,CAI T or E,CAI difficulty outside T/E
+3340547,out-and-back,2.4,145,Documented trailhead,no corroborated trailhead in saved evidence
+3340548,out-and-back,3.4,390,Documented trailhead,no corroborated trailhead in saved evidence
+3340549,out-and-back,3.2,367,Documented trailhead,no corroborated trailhead in saved evidence
+3340550,,,,Confirmed mapped route type,missing source loop flag
+3340551,,,,Confirmed mapped route type,missing source loop flag
+3340552,out-and-back,8.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3340553,out-and-back,6.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3340554,out-and-back,8.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3340555,,,,Confirmed mapped route type,missing source loop flag
+3340557,out-and-back,10,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3340559,out-and-back,12,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3340560,,,,CAI T or E,CAI difficulty outside T/E
+3340562,out-and-back,13.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3340563,out-and-back,17.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3342940,out-and-back,9.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3342948,out-and-back,3.0,381,Documented trailhead,no corroborated trailhead in saved evidence
+3342955,out-and-back,11.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3342956,out-and-back,11.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3343637,,,,Confirmed mapped route type,missing source loop flag
+3344325,out-and-back,7.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3344326,out-and-back,6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3344331,out-and-back,10,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3344792,,,,CAI T or E,CAI difficulty outside T/E
+3344796,out-and-back,15.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3344797,out-and-back,8.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3344798,,,,CAI T or E,CAI difficulty outside T/E
+3347064,out-and-back,13.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3347065,out-and-back,14.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3347072,out-and-back,22.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3347074,out-and-back,18.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3347125,out-and-back,1.8,75,Documented trailhead,no corroborated trailhead in saved evidence
+3365581,out-and-back,9.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3413833,,,,Confirmed mapped route type,missing source loop flag
+3413902,,,,Confirmed mapped route type,missing source loop flag
+3418208,,,,CAI T or E,CAI difficulty outside T/E
+3418209,,,,CAI T or E,CAI difficulty outside T/E
+3437760,out-and-back,7.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3459253,out-and-back,11.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3461017,out-and-back,7.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3478912,out-and-back,14.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3479862,out-and-back,2.8,398,Documented trailhead,no corroborated trailhead in saved evidence
+3488598,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+3488599,out-and-back,13.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3488600,,,,Confirmed mapped route type,missing source loop flag
+3488612,out-and-back,6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3488613,out-and-back,5.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3489405,out-and-back,7.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3497358,,,,Confirmed mapped route type,missing source loop flag
+3497359,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+3497383,,,,Confirmed mapped route type,missing source loop flag
+3497396,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+3497415,,,,Confirmed mapped route type,missing source loop flag
+3512181,,,,Confirmed mapped route type,missing source loop flag
+3512415,,,,Confirmed mapped route type,missing source loop flag
+3521554,out-and-back,19.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3530082,,,,CAI T or E,CAI difficulty outside T/E
+3631724,,,,CAI T or E,CAI difficulty outside T/E
+3737931,out-and-back,6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3741506,out-and-back,9.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3769870,out-and-back,11.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3801495,,,,Confirmed mapped route type,disconnected trace at stored vertices
+3837927,out-and-back,9.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3843002,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+3843671,out-and-back,11.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3843673,out-and-back,7.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3843674,out-and-back,15.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3843675,out-and-back,9.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3874558,out-and-back,63.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3896562,out-and-back,11.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3914732,out-and-back,15.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3990763,out-and-back,18.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+3993967,out-and-back,3.4,125,Documented trailhead,no corroborated trailhead in saved evidence
+4030362,,,,CAI T or E,CAI difficulty outside T/E
+4034324,out-and-back,2,47,Documented trailhead,no corroborated trailhead in saved evidence
+4225834,,,,Confirmed mapped route type,trace does not establish an outbound path between two termini
+4558985,loop,6.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+4630037,,,,Confirmed mapped route type,missing source loop flag
+4681390,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+4716462,out-and-back,1.2,64,Documented trailhead,no corroborated trailhead in saved evidence
+4848336,,,,CAI T or E,CAI difficulty outside T/E
+4849996,,,,CAI T or E,CAI difficulty outside T/E
+4850001,,,,CAI T or E,CAI difficulty outside T/E
+4850008,,,,CAI T or E,CAI difficulty outside T/E
+4850118,,,,CAI T or E,CAI difficulty outside T/E
+4850320,,,,CAI T or E,CAI difficulty outside T/E
+4850429,,,,CAI T or E,CAI difficulty outside T/E
+4850753,,,,CAI T or E,CAI difficulty outside T/E
+4850801,out-and-back,21.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+4850982,,,,CAI T or E,CAI difficulty outside T/E
+4850983,out-and-back,3.0,189,Documented trailhead,no corroborated trailhead in saved evidence
+4866449,,,,Confirmed mapped route type,missing source loop flag
+4866484,,,,CAI T or E,CAI difficulty outside T/E
+5267092,out-and-back,5.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5267093,out-and-back,4.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5267094,out-and-back,11.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5363967,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+5363988,loop,7.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5364785,loop,9.9,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5366633,,,,Confirmed mapped route type,missing source loop flag
+5366682,loop,13.3,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5366771,out-and-back,3.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5366790,,,,Confirmed mapped route type,missing source loop flag
+5366791,,,,CAI T or E,CAI difficulty outside T/E
+5367085,,,,Confirmed mapped route type,missing source loop flag
+5367100,,,,Confirmed mapped route type,missing source loop flag
+5370008,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+5370009,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+5370444,,,,Confirmed mapped route type,missing source loop flag
+5370450,,,,Confirmed mapped route type,missing source loop flag
+5370454,,,,CAI T or E,CAI difficulty outside T/E
+5370526,,,,Confirmed mapped route type,missing source loop flag
+5370554,,,,Confirmed mapped route type,missing source loop flag
+5370555,out-and-back,2.6,158,Documented trailhead,no corroborated trailhead in saved evidence
+5370573,,,,CAI T or E,CAI difficulty outside T/E
+5370596,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+5370779,out-and-back,2.8,487,Whole-hike ascent at most 400 m,whole hike exceeds ascent limit
+5370784,,,,Confirmed mapped route type,missing source loop flag
+5370837,,,,Confirmed mapped route type,missing source loop flag
+5370840,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+5372212,,,,Confirmed mapped route type,missing source loop flag
+5374940,out-and-back,9.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5380461,,,,CAI T or E,CAI difficulty outside T/E
+5380476,,,,Confirmed mapped route type,missing source loop flag
+5381900,,,,Confirmed mapped route type,missing source loop flag
+5381907,,,,Confirmed mapped route type,missing source loop flag
+5381914,,,,Confirmed mapped route type,missing source loop flag
+5381920,,,,Confirmed mapped route type,missing source loop flag
+5381957,,,,Confirmed mapped route type,missing source loop flag
+5381993,,,,Confirmed mapped route type,missing source loop flag
+5382240,,,,CAI T or E,CAI difficulty outside T/E
+5397125,,,,Confirmed mapped route type,trace does not establish an outbound path between two termini
+5397187,out-and-back,20.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5397189,out-and-back,3.4,182,Documented trailhead,no corroborated trailhead in saved evidence
+5397353,out-and-back,6.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5397359,out-and-back,5.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5397363,out-and-back,11.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5397435,out-and-back,10.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5397436,,,,CAI T or E,CAI difficulty outside T/E
+5397482,,,,CAI T or E,CAI difficulty outside T/E
+5397524,out-and-back,13.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5399500,,,,CAI T or E,CAI difficulty outside T/E
+5399556,out-and-back,10,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5399627,out-and-back,8.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5399631,out-and-back,2,101,Documented trailhead,no corroborated trailhead in saved evidence
+5401395,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5401483,out-and-back,9.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5401602,out-and-back,8.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5401643,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5402070,out-and-back,5.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5402071,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+5402074,out-and-back,2.4,284,Documented trailhead,no corroborated trailhead in saved evidence
+5402089,,,,CAI T or E,CAI difficulty outside T/E
+5402105,,,,CAI T or E,CAI difficulty outside T/E
+5402107,out-and-back,13.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5402132,out-and-back,23.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5402136,out-and-back,5.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5402140,,,,CAI T or E,CAI difficulty outside T/E
+5402144,,,,CAI T or E,CAI difficulty outside T/E
+5402148,out-and-back,4.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5424874,,,,Confirmed mapped route type,missing source loop flag
+5424955,out-and-back,13.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5425112,out-and-back,10.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5425113,out-and-back,1.2,149,Documented trailhead,no corroborated trailhead in saved evidence
+5425114,out-and-back,16.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5425115,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5425116,out-and-back,7.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5425117,,,,Confirmed mapped route type,missing source loop flag
+5425158,out-and-back,5.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5425212,out-and-back,10.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+5621268,loop,12.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+6022891,out-and-back,4.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+6160890,,,,Confirmed mapped route type,missing source loop flag
+6167083,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+6167084,,,,Confirmed mapped route type,missing source loop flag
+6167085,,,,Confirmed mapped route type,missing source loop flag
+6167086,,,,Confirmed mapped route type,missing source loop flag
+6167087,,,,Confirmed mapped route type,missing source loop flag
+6167117,,,,Confirmed mapped route type,missing source loop flag
+6167159,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+6167240,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+6193084,,,,Confirmed mapped route type,missing source loop flag
+6267271,out-and-back,3.0,392,Documented trailhead,no corroborated trailhead in saved evidence
+6269105,,,,Confirmed mapped route type,missing source loop flag
+6305411,,,,Confirmed mapped route type,missing source loop flag
+6310015,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+6559572,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+6650905,,,,Confirmed mapped route type,missing source loop flag
+6650936,,,,Confirmed mapped route type,missing source loop flag
+6650964,,,,Confirmed mapped route type,missing source loop flag
+6900863,,,,Confirmed mapped route type,missing source loop flag
+6946404,,,,CAI T or E,CAI difficulty outside T/E
+6946405,,,,CAI T or E,CAI difficulty outside T/E
+6946406,,,,CAI T or E,CAI difficulty outside T/E
+6946407,,,,CAI T or E,CAI difficulty outside T/E
+6946408,,,,Confirmed mapped route type,missing source loop flag
+6946445,,,,CAI T or E,CAI difficulty outside T/E
+6946446,,,,Confirmed mapped route type,missing source loop flag
+6946447,,,,CAI T or E,CAI difficulty outside T/E
+6946448,,,,CAI T or E,CAI difficulty outside T/E
+6946449,,,,CAI T or E,CAI difficulty outside T/E
+6946450,,,,CAI T or E,CAI difficulty outside T/E
+6946451,,,,CAI T or E,CAI difficulty outside T/E
+6946452,,,,CAI T or E,CAI difficulty outside T/E
+6946453,,,,CAI T or E,CAI difficulty outside T/E
+6946454,,,,CAI T or E,CAI difficulty outside T/E
+6946455,,,,CAI T or E,CAI difficulty outside T/E
+6946456,,,,CAI T or E,CAI difficulty outside T/E
+7114302,out-and-back,3.4,193,Documented trailhead,no corroborated trailhead in saved evidence
+7114436,out-and-back,1.0,41,Documented trailhead,no corroborated trailhead in saved evidence
+7116900,,,,Confirmed mapped route type,missing source loop flag
+7116914,,,,Confirmed mapped route type,missing source loop flag
+7116980,,,,Confirmed mapped route type,missing source loop flag
+7116982,,,,Confirmed mapped route type,missing source loop flag
+7116988,,,,Confirmed mapped route type,missing source loop flag
+7231278,,,,Confirmed mapped route type,missing source loop flag
+7231528,,,,CAI T or E,CAI difficulty outside T/E
+7235990,,,,Confirmed mapped route type,missing source loop flag
+7238833,,,,Confirmed mapped route type,missing source loop flag
+7242498,,,,Confirmed mapped route type,missing source loop flag
+7245164,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7372906,out-and-back,4.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7382497,,,,Confirmed mapped route type,missing source loop flag
+7426324,,,,Confirmed mapped route type,missing source loop flag
+7451519,,,,CAI T or E,CAI difficulty outside T/E
+7466342,,,,Confirmed mapped route type,missing source loop flag
+7466345,,,,Confirmed mapped route type,missing source loop flag
+7466346,,,,CAI T or E,CAI difficulty outside T/E
+7471626,,,,Confirmed mapped route type,missing source loop flag
+7473012,,,,CAI T or E,CAI difficulty outside T/E
+7480351,out-and-back,29.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7480353,,,,Confirmed mapped route type,missing source loop flag
+7480387,,,,Confirmed mapped route type,missing source loop flag
+7486337,,,,Confirmed mapped route type,missing source loop flag
+7494329,,,,Confirmed mapped route type,missing source loop flag
+7494330,,,,Confirmed mapped route type,missing source loop flag
+7494331,,,,Confirmed mapped route type,missing source loop flag
+7495205,,,,Confirmed mapped route type,missing source loop flag
+7495206,,,,Confirmed mapped route type,missing source loop flag
+7497505,,,,Confirmed mapped route type,missing source loop flag
+7497681,,,,Confirmed mapped route type,missing source loop flag
+7502632,,,,Confirmed mapped route type,missing source loop flag
+7550516,out-and-back,6.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7617370,,,,Confirmed mapped route type,missing source loop flag
+7631063,,,,Confirmed mapped route type,missing source loop flag
+7650304,,,,Confirmed mapped route type,missing source loop flag
+7651697,,,,Confirmed mapped route type,missing source loop flag
+7651718,,,,Confirmed mapped route type,missing source loop flag
+7651738,,,,Confirmed mapped route type,missing source loop flag
+7651757,,,,Confirmed mapped route type,missing source loop flag
+7651765,,,,Confirmed mapped route type,missing source loop flag
+7653242,,,,Confirmed mapped route type,missing source loop flag
+7653256,,,,Confirmed mapped route type,missing source loop flag
+7653293,,,,Confirmed mapped route type,missing source loop flag
+7657273,,,,Confirmed mapped route type,missing source loop flag
+7657292,,,,Confirmed mapped route type,missing source loop flag
+7657301,,,,Confirmed mapped route type,missing source loop flag
+7657315,,,,Confirmed mapped route type,missing source loop flag
+7657416,,,,Confirmed mapped route type,missing source loop flag
+7657425,,,,Confirmed mapped route type,missing source loop flag
+7657431,,,,Confirmed mapped route type,missing source loop flag
+7659954,,,,Confirmed mapped route type,missing source loop flag
+7660032,,,,Confirmed mapped route type,missing source loop flag
+7660060,,,,Confirmed mapped route type,missing source loop flag
+7660226,,,,Confirmed mapped route type,missing source loop flag
+7660230,,,,Confirmed mapped route type,missing source loop flag
+7660292,,,,Confirmed mapped route type,missing source loop flag
+7660310,,,,Confirmed mapped route type,missing source loop flag
+7660314,,,,Confirmed mapped route type,missing source loop flag
+7660319,,,,Confirmed mapped route type,missing source loop flag
+7660330,,,,Confirmed mapped route type,missing source loop flag
+7660419,,,,Confirmed mapped route type,missing source loop flag
+7660491,,,,Confirmed mapped route type,missing source loop flag
+7662895,,,,Confirmed mapped route type,missing source loop flag
+7662913,,,,Confirmed mapped route type,missing source loop flag
+7662916,,,,Confirmed mapped route type,missing source loop flag
+7665293,,,,Confirmed mapped route type,missing source loop flag
+7665373,,,,Confirmed mapped route type,missing source loop flag
+7665479,,,,Confirmed mapped route type,missing source loop flag
+7665482,,,,Confirmed mapped route type,missing source loop flag
+7665500,,,,Confirmed mapped route type,missing source loop flag
+7665506,,,,Confirmed mapped route type,missing source loop flag
+7670328,,,,Confirmed mapped route type,missing source loop flag
+7674777,,,,Confirmed mapped route type,missing source loop flag
+7680588,,,,Confirmed mapped route type,missing source loop flag
+7690499,,,,Confirmed mapped route type,missing source loop flag
+7690500,,,,Confirmed mapped route type,missing source loop flag
+7690501,,,,Confirmed mapped route type,missing source loop flag
+7690502,,,,Confirmed mapped route type,missing source loop flag
+7690503,,,,Confirmed mapped route type,missing source loop flag
+7690606,,,,Confirmed mapped route type,missing source loop flag
+7700146,,,,Confirmed mapped route type,missing source loop flag
+7700147,,,,Confirmed mapped route type,missing source loop flag
+7700148,,,,Confirmed mapped route type,missing source loop flag
+7700284,,,,Confirmed mapped route type,missing source loop flag
+7700285,,,,Confirmed mapped route type,missing source loop flag
+7700286,,,,Confirmed mapped route type,missing source loop flag
+7700287,,,,Confirmed mapped route type,missing source loop flag
+7700940,,,,CAI T or E,CAI difficulty outside T/E
+7700941,,,,Confirmed mapped route type,missing source loop flag
+7700942,,,,Confirmed mapped route type,missing source loop flag
+7700943,,,,CAI T or E,CAI difficulty outside T/E
+7700944,,,,CAI T or E,CAI difficulty outside T/E
+7700985,,,,Confirmed mapped route type,missing source loop flag
+7703946,,,,Confirmed mapped route type,missing source loop flag
+7704540,,,,Confirmed mapped route type,missing source loop flag
+7704541,,,,Confirmed mapped route type,missing source loop flag
+7705140,,,,Confirmed mapped route type,missing source loop flag
+7705141,,,,Confirmed mapped route type,missing source loop flag
+7705142,,,,Confirmed mapped route type,missing source loop flag
+7705143,,,,Confirmed mapped route type,missing source loop flag
+7705267,,,,CAI T or E,CAI difficulty outside T/E
+7705268,,,,Confirmed mapped route type,missing source loop flag
+7705269,,,,Confirmed mapped route type,missing source loop flag
+7705270,,,,Confirmed mapped route type,missing source loop flag
+7705278,,,,CAI T or E,CAI difficulty outside T/E
+7706212,,,,Confirmed mapped route type,missing source loop flag
+7706213,,,,CAI T or E,CAI difficulty outside T/E
+7706215,,,,Confirmed mapped route type,missing source loop flag
+7936406,,,,Confirmed mapped route type,missing source loop flag
+7943965,,,,Confirmed mapped route type,missing source loop flag
+7949073,out-and-back,2,231,Documented trailhead,no corroborated trailhead in saved evidence
+7950903,,,,Confirmed mapped route type,missing source loop flag
+7950905,,,,CAI T or E,CAI difficulty outside T/E
+7951757,out-and-back,11.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7951917,out-and-back,7.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7951940,out-and-back,0.8,57,Documented trailhead,no corroborated trailhead in saved evidence
+7961145,out-and-back,12.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7961322,out-and-back,1.2,182,Documented trailhead,no corroborated trailhead in saved evidence
+7963904,,,,CAI T or E,CAI difficulty outside T/E
+7963926,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+7963938,,,,CAI T or E,CAI difficulty outside T/E
+7964543,out-and-back,2.2,123,Documented trailhead,no corroborated trailhead in saved evidence
+7968831,out-and-back,1.2,64,Documented trailhead,no corroborated trailhead in saved evidence
+7968843,out-and-back,1.6,93,Documented trailhead,no corroborated trailhead in saved evidence
+7968848,out-and-back,0.8,24,Documented trailhead,no corroborated trailhead in saved evidence
+7976977,out-and-back,3.0,288,Documented trailhead,no corroborated trailhead in saved evidence
+7981036,out-and-back,3.0,157,Documented trailhead,no corroborated trailhead in saved evidence
+7981101,out-and-back,3.4,219,Documented trailhead,no corroborated trailhead in saved evidence
+7986892,,,,Confirmed mapped route type,missing source loop flag
+7995339,out-and-back,9.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7995821,out-and-back,7.0,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+7997557,,,,CAI T or E,CAI difficulty outside T/E
+7997687,,,,CAI T or E,CAI difficulty outside T/E
+8020141,,,,CAI T or E,CAI difficulty outside T/E
+8023855,,,,CAI T or E,CAI difficulty outside T/E
+8023883,,,,CAI T or E,CAI difficulty outside T/E
+8023887,,,,Confirmed mapped route type,missing source loop flag
+8023891,out-and-back,2.6,212,Documented trailhead,no corroborated trailhead in saved evidence
+8023959,out-and-back,1.8,210,Documented trailhead,no corroborated trailhead in saved evidence
+8023964,,,,Confirmed mapped route type,missing source loop flag
+8024118,,,,CAI T or E,CAI difficulty outside T/E
+8024850,,,,CAI T or E,CAI difficulty outside T/E
+8024896,out-and-back,10.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8025030,,,,CAI T or E,CAI difficulty outside T/E
+8033151,,,,Confirmed mapped route type,missing source loop flag
+8035142,out-and-back,3.6,243,Documented trailhead,no corroborated trailhead in saved evidence
+8035267,out-and-back,1.2,104,Documented trailhead,no corroborated trailhead in saved evidence
+8035271,out-and-back,0.8,16,Documented trailhead,no corroborated trailhead in saved evidence
+8041579,,,,CAI T or E,CAI difficulty outside T/E
+8041639,out-and-back,4.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8041833,out-and-back,7.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8041853,,,,CAI T or E,CAI difficulty outside T/E
+8041862,out-and-back,4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8041896,,,,Confirmed mapped route type,missing source loop flag
+8041930,out-and-back,2.2,126,Documented trailhead,no corroborated trailhead in saved evidence
+8042203,,,,Confirmed mapped route type,trace does not establish an outbound path between two termini
+8042245,out-and-back,3.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8042250,out-and-back,4.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8042260,out-and-back,2.8,155,Documented trailhead,no corroborated trailhead in saved evidence
+8042273,out-and-back,8.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8042289,out-and-back,8.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8042344,out-and-back,4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8042374,out-and-back,4.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8046532,,,,Confirmed mapped route type,missing source loop flag
+8046635,out-and-back,12.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8049727,out-and-back,3.2,357,Documented trailhead,no corroborated trailhead in saved evidence
+8049766,out-and-back,6.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8049832,,,,CAI T or E,CAI difficulty outside T/E
+8053828,,,,CAI T or E,CAI difficulty outside T/E
+8054006,out-and-back,1.4,105,Documented trailhead,no corroborated trailhead in saved evidence
+8054043,out-and-back,4.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8054529,,,,CAI T or E,CAI difficulty outside T/E
+8055853,out-and-back,7.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8058289,out-and-back,46.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8058417,out-and-back,6.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8060956,out-and-back,14.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8061235,out-and-back,4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8081346,out-and-back,6.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8081372,out-and-back,3.2,270,Documented trailhead,no corroborated trailhead in saved evidence
+8081387,out-and-back,2,236,Documented trailhead,no corroborated trailhead in saved evidence
+8085620,out-and-back,5.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8111208,out-and-back,2.4,159,Documented trailhead,no corroborated trailhead in saved evidence
+8125543,,,,CAI T or E,CAI difficulty outside T/E
+8138888,out-and-back,3.4,443,Whole-hike ascent at most 400 m,whole hike exceeds ascent limit
+8139093,out-and-back,2.4,217,Documented trailhead,no corroborated trailhead in saved evidence
+8139118,out-and-back,5.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8227251,,,,CAI T or E,CAI difficulty outside T/E
+8331881,out-and-back,4.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8378170,out-and-back,0.8,89,Documented trailhead,no corroborated trailhead in saved evidence
+8539119,,,,Confirmed mapped route type,missing source loop flag
+8550022,,,,Confirmed mapped route type,missing source loop flag
+8550057,,,,Confirmed mapped route type,missing source loop flag
+8550058,,,,Confirmed mapped route type,missing source loop flag
+8550062,,,,Confirmed mapped route type,missing source loop flag
+8550063,,,,Confirmed mapped route type,missing source loop flag
+8550110,,,,CAI T or E,CAI difficulty outside T/E
+8550111,,,,Confirmed mapped route type,missing source loop flag
+8550207,out-and-back,23.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8550389,,,,Confirmed mapped route type,missing source loop flag
+8550413,,,,Confirmed mapped route type,missing source loop flag
+8550414,,,,Confirmed mapped route type,missing source loop flag
+8550418,,,,Confirmed mapped route type,missing source loop flag
+8550419,,,,Confirmed mapped route type,missing source loop flag
+8550518,,,,Confirmed mapped route type,missing source loop flag
+8550530,,,,Confirmed mapped route type,missing source loop flag
+8550531,,,,Confirmed mapped route type,missing source loop flag
+8550557,,,,Confirmed mapped route type,missing source loop flag
+8550558,,,,Confirmed mapped route type,missing source loop flag
+8550559,,,,Confirmed mapped route type,missing source loop flag
+8550591,,,,Confirmed mapped route type,missing source loop flag
+8550592,,,,Confirmed mapped route type,missing source loop flag
+8550593,,,,Confirmed mapped route type,missing source loop flag
+8551048,,,,Confirmed mapped route type,missing source loop flag
+8551049,,,,Confirmed mapped route type,missing source loop flag
+8688651,,,,CAI T or E,CAI difficulty outside T/E
+8688652,,,,Confirmed mapped route type,missing source loop flag
+8688653,,,,Confirmed mapped route type,missing source loop flag
+8688763,,,,Confirmed mapped route type,missing source loop flag
+8688834,,,,Confirmed mapped route type,missing source loop flag
+8688835,,,,Confirmed mapped route type,missing source loop flag
+8688866,,,,Confirmed mapped route type,missing source loop flag
+8688867,,,,Confirmed mapped route type,missing source loop flag
+8689541,,,,Confirmed mapped route type,missing source loop flag
+8689543,,,,Confirmed mapped route type,missing source loop flag
+8689544,,,,Confirmed mapped route type,missing source loop flag
+8689617,,,,Confirmed mapped route type,missing source loop flag
+8689619,,,,Confirmed mapped route type,missing source loop flag
+8689620,,,,Confirmed mapped route type,missing source loop flag
+8701170,,,,CAI T or E,CAI difficulty outside T/E
+8701186,out-and-back,8.6,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8701200,out-and-back,2.4,187,Documented trailhead,no corroborated trailhead in saved evidence
+8701224,,,,CAI T or E,CAI difficulty outside T/E
+8701363,,,,CAI T or E,CAI difficulty outside T/E
+8701364,,,,Confirmed mapped route type,missing source loop flag
+8704476,,,,Confirmed mapped route type,missing source loop flag
+8704561,out-and-back,2.2,287,Documented trailhead,no corroborated trailhead in saved evidence
+8751717,,,,CAI T or E,CAI difficulty outside T/E
+8896838,loop,17.5,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+8898794,,,,Confirmed mapped route type,missing source loop flag
+8899261,,,,Confirmed mapped route type,missing source loop flag
+8899522,,,,Confirmed mapped route type,trace does not establish a complete mapped loop
+8921705,,,,CAI T or E,CAI difficulty outside T/E
+8921751,,,,CAI T or E,CAI difficulty outside T/E
+8921778,out-and-back,0.2,0,Documented trailhead,no corroborated trailhead in saved evidence
+8921915,,,,CAI T or E,CAI difficulty outside T/E
+8921957,,,,CAI T or E,CAI difficulty outside T/E
+8945829,,,,CAI T or E,CAI difficulty outside T/E
+8946127,,,,CAI T or E,CAI difficulty outside T/E
+9167770,out-and-back,4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+9168566,,,,CAI T or E,CAI difficulty outside T/E
+9171299,,,,CAI T or E,CAI difficulty outside T/E
+9171455,out-and-back,0.6,40,Documented trailhead,no corroborated trailhead in saved evidence
+9193567,,,,CAI T or E,CAI difficulty outside T/E
+9236270,out-and-back,42.2,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+9392208,out-and-back,12.8,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+941586,,,,Confirmed mapped route type,missing source loop flag
+9438382,,,,Confirmed mapped route type,missing source loop flag
+9440089,,,,CAI T or E,CAI difficulty outside T/E
+9440094,,,,Confirmed mapped route type,missing source loop flag
+9448187,,,,Confirmed mapped route type,missing source loop flag
+9524168,,,,CAI T or E,CAI difficulty outside T/E
+9524186,,,,Confirmed mapped route type,missing source loop flag
+9548168,,,,Confirmed mapped route type,missing source loop flag
+958261,,,,Confirmed mapped route type,missing source loop flag
+9694967,,,,Confirmed mapped route type,missing source loop flag
+9738757,,,,Confirmed mapped route type,missing source loop flag
+9807660,,,,Confirmed mapped route type,missing source loop flag
+9807671,,,,Confirmed mapped route type,missing source loop flag
+9807672,,,,Confirmed mapped route type,missing source loop flag
+9807738,,,,CAI T or E,CAI difficulty outside T/E
+9807771,,,,Confirmed mapped route type,missing source loop flag
+9807772,,,,Confirmed mapped route type,missing source loop flag
+9807809,out-and-back,5.4,,Whole-hike distance at most 3.7 km,whole hike exceeds distance limit
+9807828,,,,Confirmed mapped route type,missing source loop flag
+9807829,,,,Confirmed mapped route type,missing source loop flag
+9807830,,,,Confirmed mapped route type,missing source loop flag
+9807833,,,,Confirmed mapped route type,missing source loop flag
+9807847,,,,Confirmed mapped route type,missing source loop flag
+9807848,,,,Confirmed mapped route type,missing source loop flag
+9959268,,,,Confirmed mapped route type,missing source loop flag
+9962368,,,,CAI T or E,CAI difficulty outside T/E
+9962608,,,,CAI T or E,CAI difficulty outside T/E
+9973547,,,,Confirmed mapped route type,missing source loop flag
+9973647,,,,Confirmed mapped route type,missing source loop flag
+9974038,,,,Confirmed mapped route type,missing source loop flag
+9974085,,,,Confirmed mapped route type,missing source loop flag
+9974146,,,,Confirmed mapped route type,missing source loop flag
+9974447,,,,Confirmed mapped route type,missing source loop flag
+9974448,,,,Confirmed mapped route type,missing source loop flag
+9974896,,,,Confirmed mapped route type,missing source loop flag
+9975080,,,,Confirmed mapped route type,missing source loop flag
+9975101,,,,Confirmed mapped route type,missing source loop flag
+9975166,,,,Confirmed mapped route type,missing source loop flag
+9975188,,,,Confirmed mapped route type,missing source loop flag

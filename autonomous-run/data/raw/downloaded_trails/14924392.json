@@ -1,0 +1,160 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 9798,
+    "relation_id": 14924392,
+    "source": "survey:CAI",
+    "cai_scale": "T",
+    "from": "San Martino",
+    "to": "Vallalta",
+    "ref": "206B",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/9798",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-10-27 13:46:49",
+    "itinerary": [],
+    "name": null,
+    "ascent": 22,
+    "ele_to": 1062,
+    "layers": [
+      4
+    ],
+    "osm_id": 14924392,
+    "descent": 2,
+    "ele_max": 1066,
+    "ele_min": 1041,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.3,
+    "ele_from": 1043,
+    "roundtrip": null,
+    "description": "",
+    "taxonomy_where": {
+      "R46521": {
+        "en": "Duno",
+        "it": "Duno"
+      },
+      "R46522": {
+        "en": "Cassano Valcuvia",
+        "it": "Cassano Valcuvia"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2022-12-14"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          8.7427187,
+          45.9278374,
+          0
+        ],
+        [
+          8.7429993,
+          45.9276136,
+          0
+        ],
+        [
+          8.7431886,
+          45.9274346,
+          0
+        ],
+        [
+          8.7433322,
+          45.9272459,
+          0
+        ],
+        [
+          8.7434017,
+          45.9270921,
+          0
+        ],
+        [
+          8.7434574,
+          45.9269062,
+          0
+        ],
+        [
+          8.7435257,
+          45.9267725,
+          0
+        ],
+        [
+          8.7436331,
+          45.926666,
+          0
+        ],
+        [
+          8.7438289,
+          45.9265318,
+          0
+        ],
+        [
+          8.7439969,
+          45.9263809,
+          0
+        ],
+        [
+          8.744139,
+          45.9262812,
+          0
+        ],
+        [
+          8.7442853,
+          45.9261609,
+          0
+        ],
+        [
+          8.7443568,
+          45.9261426,
+          0
+        ],
+        [
+          8.7444081,
+          45.9261578,
+          0
+        ],
+        [
+          8.7443712,
+          45.9262683,
+          0
+        ],
+        [
+          8.7443694,
+          45.9262908,
+          0
+        ],
+        [
+          8.7443523,
+          45.9265019,
+          0
+        ],
+        [
+          8.7444031,
+          45.9266016,
+          0
+        ],
+        [
+          8.7444742,
+          45.9266936,
+          0
+        ],
+        [
+          8.7445185,
+          45.9267509,
+          0
+        ],
+        [
+          8.7445947,
+          45.9268414,
+          0
+        ]
+      ]
+    ]
+  }
+}

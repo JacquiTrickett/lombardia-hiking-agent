@@ -1,0 +1,48 @@
+{
+  "provider": "FOSSGIS OSRM using OpenStreetMap",
+  "profile": "car",
+  "purpose": "Via Salvatore Sassi station-area road point to the car endpoint serving the mapped start of CAI 902",
+  "trail_id": "14597941",
+  "url": "https://routing.openstreetmap.de/routed-car/route/v1/driving/9.392580,45.855744;9.4280777,45.8626365?steps=false&overview=false",
+  "retrieved_at": "2026-12-05T12:11:09+01:00",
+  "response": {
+    "code": "Ok",
+    "routes": [
+      {
+        "legs": [
+          {
+            "steps": [],
+            "weight": 866.9,
+            "summary": "",
+            "duration": 861.4,
+            "distance": 6567.9
+          }
+        ],
+        "weight_name": "routability",
+        "weight": 866.9,
+        "duration": 861.4,
+        "distance": 6567.9
+      }
+    ],
+    "waypoints": [
+      {
+        "hint": "uT6giLo-oIgoAAAAAAAAACEAAAAAAAAARLMDQQAAAADqPthAAAAAABQAAAAAAAAAEAAAAAAAAAAOKwEAtlGPAPuzuwLEUY8AALS7AgQAvwMAAAAA",
+        "location": [
+          9.392566,
+          45.855739
+        ],
+        "name": "",
+        "distance": 1.22076176
+      },
+      {
+        "hint": "iXxThO_eVYQSAAAAAAAAAAAAAAAAAAAAwrBzQAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAAAAAAAOKwEAh9uPAEvQuwJu3I8A7c67AgAAzwoAAAAA",
+        "location": [
+          9.427847,
+          45.862987
+        ],
+        "name": "",
+        "distance": 42.83704107
+      }
+    ]
+  }
+}

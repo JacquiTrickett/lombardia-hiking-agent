@@ -1,0 +1,141 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 30583,
+    "relation_id": 20000765,
+    "source": "survey:CAI",
+    "cai_scale": "E",
+    "from": "Punt di Strolegh",
+    "to": "Munt del Ross",
+    "ref": "626B",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/30583",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2026-02-17 21:03:53",
+    "itinerary": [],
+    "name": [],
+    "ascent": 83,
+    "ele_to": 554,
+    "layers": [
+      4
+    ],
+    "osm_id": 20000765,
+    "descent": 0,
+    "ele_max": 556,
+    "ele_min": 454,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.5,
+    "ele_from": 471,
+    "roundtrip": null,
+    "searchable": "",
+    "description": "",
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2026-02-17"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          9.1155823,
+          46.0472357,
+          0
+        ],
+        [
+          9.1152478,
+          46.0472547,
+          0
+        ],
+        [
+          9.1149877,
+          46.0471056,
+          0
+        ],
+        [
+          9.1143633,
+          46.0470016,
+          0
+        ],
+        [
+          9.1142204,
+          46.0470932,
+          0
+        ],
+        [
+          9.1141507,
+          46.0469884,
+          0
+        ],
+        [
+          9.1138489,
+          46.0470084,
+          0
+        ],
+        [
+          9.1138272,
+          46.0471601,
+          0
+        ],
+        [
+          9.1138145,
+          46.0472746,
+          0
+        ],
+        [
+          9.1136388,
+          46.0472039,
+          0
+        ],
+        [
+          9.1135366,
+          46.0473642,
+          0
+        ],
+        [
+          9.1130281,
+          46.0472261,
+          0
+        ],
+        [
+          9.1128696,
+          46.0472063,
+          0
+        ],
+        [
+          9.1127047,
+          46.0471645,
+          0
+        ],
+        [
+          9.1123464,
+          46.0470016,
+          0
+        ],
+        [
+          9.1118938,
+          46.0468179,
+          0
+        ],
+        [
+          9.1115415,
+          46.0466295,
+          0
+        ],
+        [
+          9.111359,
+          46.0464609,
+          0
+        ],
+        [
+          9.1112178,
+          46.0462601,
+          0
+        ]
+      ]
+    ]
+  }
+}

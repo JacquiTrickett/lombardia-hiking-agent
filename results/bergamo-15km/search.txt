@@ -1,0 +1,8 @@
+Saved driving destinations: 2 usable, 0 unconfirmed. The results are limited to this routing evidence.
+
+## Ordinary hiking
+Selected grades: Easy (CAI T), Moderate (CAI E).
+Grade filter: 2 of 2 saved driving destinations match.
+Whole-hike limits: 2 remain, 0 exceed a limit, and 0 are unconfirmed.
+Road limit: 0 remain, 2 exceed the road cap.
+Confirmed matches before shortlisting: 0.

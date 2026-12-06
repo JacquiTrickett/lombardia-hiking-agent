@@ -1,0 +1,121 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 3583,
+    "relation_id": 7951940,
+    "source": "survey:CAI",
+    "cai_scale": "E",
+    "from": "Ronchi",
+    "to": "Bagnolo",
+    "ref": "516B",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/3583",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-10-27 13:43:03",
+    "itinerary": [],
+    "name": "Sentiero dei Ronchi",
+    "ascent": 9,
+    "ele_to": 378,
+    "layers": [
+      4
+    ],
+    "osm_id": 7951940,
+    "descent": 48,
+    "ele_max": 417,
+    "ele_min": 360,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.4,
+    "ele_from": 417,
+    "roundtrip": "no",
+    "description": "",
+    "taxonomy_where": {
+      "R45412": {
+        "en": "Salò",
+        "it": "Salò"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2023-01-18"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          10.5140305,
+          45.6261559,
+          0
+        ],
+        [
+          10.5144597,
+          45.6262159,
+          0
+        ],
+        [
+          10.5148244,
+          45.626366,
+          0
+        ],
+        [
+          10.5150819,
+          45.6265686,
+          0
+        ],
+        [
+          10.5154038,
+          45.6266436,
+          0
+        ],
+        [
+          10.5156935,
+          45.6266436,
+          0
+        ],
+        [
+          10.5161977,
+          45.6266061,
+          0
+        ],
+        [
+          10.5166805,
+          45.6267786,
+          0
+        ],
+        [
+          10.5169058,
+          45.6268762,
+          0
+        ],
+        [
+          10.5174637,
+          45.6268687,
+          0
+        ],
+        [
+          10.5180431,
+          45.6268087,
+          0
+        ],
+        [
+          10.5187619,
+          45.6269212,
+          0
+        ],
+        [
+          10.5192555,
+          45.6270488,
+          0
+        ],
+        [
+          10.5193048,
+          45.6270575,
+          0
+        ]
+      ]
+    ]
+  }
+}

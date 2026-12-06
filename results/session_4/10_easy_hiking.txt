@@ -1,0 +1,9 @@
+Saved driving destinations: 2 usable, 0 unconfirmed. The results are limited to this routing evidence.
+
+## Ordinary hiking
+Selected grades: Easy (CAI T).
+Grade filter: 1 of 2 saved driving destinations match.
+Whole-hike limits: 1 remain, 0 exceed a limit, and 0 are unconfirmed.
+Road limit: 1 remain, 0 exceed the road cap.
+Confirmed matches before shortlisting: 1.
+- San Giorgio loop (651A) · CAI T · 17.40 km by road, about 22 min · 3.8 km whole hike, 75 m ascent. Weather: saved point forecast available.

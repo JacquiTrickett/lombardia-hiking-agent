@@ -1,0 +1,161 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 15938,
+    "relation_id": 15689647,
+    "source": "survey:CAI;Comunità montana dell'Oltrepò Pavese",
+    "cai_scale": "E",
+    "from": "Casa del Partigiano",
+    "to": "Belvedere-panchina",
+    "ref": "143D",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/15938",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-10-27 13:49:50",
+    "itinerary": [],
+    "name": null,
+    "ascent": 0,
+    "ele_to": 521,
+    "layers": [
+      4
+    ],
+    "osm_id": 15689647,
+    "descent": 0,
+    "ele_max": 525,
+    "ele_min": 505,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.1,
+    "ele_from": 521,
+    "roundtrip": null,
+    "description": "",
+    "taxonomy_where": {
+      "R43624": {
+        "en": "Varzi",
+        "it": "Varzi"
+      }
+    },
+    "duration_forward": 0,
+    "duration_backward": 0,
+    "validation_date": "2023-05-03"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          9.1807386,
+          44.8142877,
+          0
+        ],
+        [
+          9.1807276,
+          44.8143097,
+          0
+        ],
+        [
+          9.1807182,
+          44.8143441,
+          0
+        ],
+        [
+          9.1807135,
+          44.8143729,
+          0
+        ],
+        [
+          9.1807057,
+          44.8143984,
+          0
+        ],
+        [
+          9.1806885,
+          44.8144384,
+          0
+        ],
+        [
+          9.1806697,
+          44.8144794,
+          0
+        ],
+        [
+          9.1806478,
+          44.8145194,
+          0
+        ],
+        [
+          9.1806322,
+          44.8145527,
+          0
+        ],
+        [
+          9.180615,
+          44.8145882,
+          0
+        ],
+        [
+          9.1806024,
+          44.8146115,
+          0
+        ],
+        [
+          9.1805931,
+          44.8146314,
+          0
+        ],
+        [
+          9.1805852,
+          44.8146492,
+          0
+        ],
+        [
+          9.1805852,
+          44.8146681,
+          0
+        ],
+        [
+          9.1805837,
+          44.814698,
+          0
+        ],
+        [
+          9.1805837,
+          44.8147224,
+          0
+        ],
+        [
+          9.1805837,
+          44.814748,
+          0
+        ],
+        [
+          9.1805837,
+          44.8147646,
+          0
+        ],
+        [
+          9.1805962,
+          44.814799,
+          0
+        ],
+        [
+          9.1805996,
+          44.8148219,
+          0
+        ],
+        [
+          9.1805962,
+          44.8148456,
+          0
+        ],
+        [
+          9.1805915,
+          44.8148678,
+          0
+        ]
+      ]
+    ]
+  }
+}

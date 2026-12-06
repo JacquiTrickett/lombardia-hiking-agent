@@ -1,0 +1,164 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 30525,
+    "relation_id": 19977482,
+    "source": "survey:CAI",
+    "cai_scale": "E",
+    "from": "Sent. 608A",
+    "to": "Sent. 614",
+    "ref": "614A",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/30525",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2026-02-13 21:01:15",
+    "itinerary": [],
+    "name": [],
+    "ascent": 44,
+    "ele_to": 1021,
+    "layers": [
+      4
+    ],
+    "osm_id": 19977482,
+    "descent": 0,
+    "ele_max": 1027,
+    "ele_min": 960,
+    "excerpt": "",
+    "network": "lwn",
+    "dem_data": {
+      "ascent": 44,
+      "ele_to": 1021,
+      "descent": 0,
+      "ele_max": 1027,
+      "ele_min": 960,
+      "distance": 0.3,
+      "ele_from": 977,
+      "round_trip": true,
+      "duration_forward": 15,
+      "duration_backward": 15,
+      "duration_forward_bike": 15,
+      "duration_backward_bike": 15,
+      "duration_forward_hiking": 15,
+      "duration_backward_hiking": 15
+    },
+    "distance": 0.3,
+    "ele_from": 977,
+    "roundtrip": null,
+    "searchable": "",
+    "description": "",
+    "manual_data": null,
+    "taxonomy_where": {
+      "R46686": {
+        "en": "Valsolda",
+        "it": "Valsolda"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2026-02-13"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          9.0523548,
+          46.0413483,
+          0
+        ],
+        [
+          9.0524613,
+          46.0413963,
+          0
+        ],
+        [
+          9.0524411,
+          46.0414674,
+          0
+        ],
+        [
+          9.0524263,
+          46.0415195,
+          0
+        ],
+        [
+          9.0523609,
+          46.0416573,
+          0
+        ],
+        [
+          9.0523632,
+          46.0418291,
+          0
+        ],
+        [
+          9.0523376,
+          46.0419377,
+          0
+        ],
+        [
+          9.0523025,
+          46.0421695,
+          0
+        ],
+        [
+          9.0522979,
+          46.0423218,
+          0
+        ],
+        [
+          9.0523609,
+          46.0425115,
+          0
+        ],
+        [
+          9.0523282,
+          46.0425844,
+          0
+        ],
+        [
+          9.0523054,
+          46.0426311,
+          0
+        ],
+        [
+          9.0521082,
+          46.0426808,
+          0
+        ],
+        [
+          9.0522979,
+          46.0427416,
+          0
+        ],
+        [
+          9.0523025,
+          46.0428713,
+          0
+        ],
+        [
+          9.0521414,
+          46.0429961,
+          0
+        ],
+        [
+          9.0519616,
+          46.0432246,
+          0
+        ],
+        [
+          9.0517912,
+          46.0433364,
+          0
+        ],
+        [
+          9.051716,
+          46.0434113,
+          0
+        ]
+      ]
+    ]
+  }
+}

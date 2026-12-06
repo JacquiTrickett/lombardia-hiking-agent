@@ -1,0 +1,120 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 17795,
+    "relation_id": 14714452,
+    "source": "survey:CAI;REL",
+    "cai_scale": "T",
+    "from": "Lozza",
+    "to": "Dorsale RTO",
+    "ref": "520B",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/17795",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2026-02-11 13:59:18",
+    "itinerary": [],
+    "name": "520B Collegmaento Lozza-Dorsale RTO",
+    "ascent": 0,
+    "ele_to": 278,
+    "layers": [
+      4
+    ],
+    "osm_id": 14714452,
+    "descent": 51,
+    "ele_max": 329,
+    "ele_min": 285,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 1,
+    "ele_from": 329,
+    "roundtrip": null,
+    "description": "",
+    "taxonomy_where": {
+      "R46077": {
+        "en": "Lozza",
+        "it": "Lozza"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 30,
+    "validation_date": "2022-12-08"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          8.8613839,
+          45.7722124,
+          0
+        ],
+        [
+          8.8615529,
+          45.7720617,
+          0
+        ],
+        [
+          8.8622149,
+          45.7714926,
+          0
+        ],
+        [
+          8.8647002,
+          45.7693958,
+          0
+        ]
+      ],
+      [
+        [
+          8.8613839,
+          45.7722124,
+          0
+        ],
+        [
+          8.8613118,
+          45.7724387,
+          0
+        ]
+      ],
+      [
+        [
+          8.8613118,
+          45.7724387,
+          0
+        ],
+        [
+          8.8613295,
+          45.7724731,
+          0
+        ],
+        [
+          8.8613242,
+          45.7725423,
+          0
+        ],
+        [
+          8.8612792,
+          45.7726058,
+          0
+        ],
+        [
+          8.8612015,
+          45.7726516,
+          0
+        ],
+        [
+          8.8611536,
+          45.7726655,
+          0
+        ],
+        [
+          8.8611027,
+          45.7726722,
+          0
+        ]
+      ]
+    ]
+  }
+}

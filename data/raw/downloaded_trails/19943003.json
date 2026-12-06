@@ -1,0 +1,221 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 30443,
+    "relation_id": 19943003,
+    "source": "survey:CAI",
+    "cai_scale": "T",
+    "from": "Cressogno",
+    "to": "Pisò",
+    "ref": "619A",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/30443",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2026-02-13 17:43:07",
+    "itinerary": [],
+    "name": [],
+    "ascent": 91,
+    "ele_to": 406,
+    "layers": [
+      4
+    ],
+    "osm_id": 19943003,
+    "descent": 0,
+    "ele_max": 413,
+    "ele_min": 299,
+    "excerpt": "",
+    "network": "lwn",
+    "dem_data": {
+      "ascent": 91,
+      "ele_to": 406,
+      "descent": 0,
+      "ele_max": 413,
+      "ele_min": 299,
+      "distance": 0.4,
+      "ele_from": 314,
+      "round_trip": true,
+      "duration_forward": 15,
+      "duration_backward": 15,
+      "duration_forward_bike": 30,
+      "duration_backward_bike": 15,
+      "duration_forward_hiking": 15,
+      "duration_backward_hiking": 15
+    },
+    "distance": 0.4,
+    "ele_from": 314,
+    "roundtrip": null,
+    "searchable": "",
+    "description": "",
+    "manual_data": null,
+    "taxonomy_where": {
+      "R46686": {
+        "en": "Valsolda",
+        "it": "Valsolda"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2026-02-13"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          9.0743722,
+          46.0247354,
+          0
+        ],
+        [
+          9.0743591,
+          46.0247499,
+          0
+        ],
+        [
+          9.0744351,
+          46.0247436,
+          0
+        ],
+        [
+          9.0744584,
+          46.0248493,
+          0
+        ],
+        [
+          9.0743843,
+          46.0248844,
+          0
+        ],
+        [
+          9.0743959,
+          46.0249465,
+          0
+        ],
+        [
+          9.0742218,
+          46.0249854,
+          0
+        ],
+        [
+          9.0742192,
+          46.0250165,
+          0
+        ],
+        [
+          9.0742943,
+          46.0250517,
+          0
+        ],
+        [
+          9.0743544,
+          46.025138,
+          0
+        ],
+        [
+          9.0744218,
+          46.0251667,
+          0
+        ],
+        [
+          9.0746293,
+          46.0252661,
+          0
+        ],
+        [
+          9.0746771,
+          46.0253674,
+          0
+        ],
+        [
+          9.0745833,
+          46.0254418,
+          0
+        ],
+        [
+          9.0744281,
+          46.0255264,
+          0
+        ],
+        [
+          9.0741205,
+          46.0256074,
+          0
+        ],
+        [
+          9.0741545,
+          46.0256903,
+          0
+        ],
+        [
+          9.0738916,
+          46.0257611,
+          0
+        ],
+        [
+          9.0739839,
+          46.0258167,
+          0
+        ],
+        [
+          9.0739828,
+          46.0259436,
+          0
+        ],
+        [
+          9.0738165,
+          46.0260255,
+          0
+        ],
+        [
+          9.0736771,
+          46.0261149,
+          0
+        ],
+        [
+          9.0737428,
+          46.0261636,
+          0
+        ],
+        [
+          9.0737377,
+          46.0262124,
+          0
+        ]
+      ],
+      [
+        [
+          9.0737377,
+          46.0262124,
+          0
+        ],
+        [
+          9.0739064,
+          46.0262562,
+          0
+        ],
+        [
+          9.0740833,
+          46.0263798,
+          0
+        ],
+        [
+          9.0743409,
+          46.0264753,
+          0
+        ],
+        [
+          9.0746266,
+          46.0265432,
+          0
+        ],
+        [
+          9.0749589,
+          46.0266167,
+          0
+        ]
+      ]
+    ]
+  }
+}

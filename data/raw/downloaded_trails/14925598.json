@@ -1,0 +1,167 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 18436,
+    "relation_id": 14925598,
+    "source": "survey:CAI",
+    "cai_scale": "T",
+    "from": "Porto Dusano",
+    "to": "La Canal",
+    "ref": "801C",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/18436",
+    "sda": 4,
+    "issues_status": "percorribile",
+    "issues_description": "",
+    "issues_last_update": "2023-07-31T22:00:00.000000Z",
+    "updated_at": "2025-10-27 13:49:03",
+    "itinerary": [],
+    "name": null,
+    "ascent": 22,
+    "ele_to": 98,
+    "layers": [
+      4
+    ],
+    "osm_id": 14925598,
+    "descent": 7,
+    "ele_max": 113,
+    "ele_min": 63,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.4,
+    "ele_from": 83,
+    "roundtrip": null,
+    "description": "Da Porto Dusano collegamento al sentiero 801",
+    "taxonomy_where": {
+      "R45273": {
+        "en": "Manerba del Garda",
+        "it": "Manerba del Garda"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2022-11-27"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          10.5693583,
+          45.5462693,
+          0
+        ],
+        [
+          10.5691422,
+          45.5460464,
+          0
+        ],
+        [
+          10.5689296,
+          45.5459628,
+          0
+        ],
+        [
+          10.5685268,
+          45.5458356,
+          0
+        ],
+        [
+          10.5681549,
+          45.545702,
+          0
+        ],
+        [
+          10.5680986,
+          45.5456599,
+          0
+        ],
+        [
+          10.5680618,
+          45.5456053,
+          0
+        ],
+        [
+          10.5680289,
+          45.5455766,
+          0
+        ]
+      ],
+      [
+        [
+          10.5693583,
+          45.5462693,
+          0
+        ],
+        [
+          10.5694594,
+          45.546303,
+          0
+        ],
+        [
+          10.5695115,
+          45.546327,
+          0
+        ]
+      ],
+      [
+        [
+          10.5695115,
+          45.546327,
+          0
+        ],
+        [
+          10.5695722,
+          45.5463573,
+          0
+        ],
+        [
+          10.5698135,
+          45.5465076,
+          0
+        ],
+        [
+          10.5699021,
+          45.5465707,
+          0
+        ]
+      ],
+      [
+        [
+          10.571621,
+          45.5477121,
+          0
+        ],
+        [
+          10.5713782,
+          45.5476026,
+          0
+        ],
+        [
+          10.5711584,
+          45.5474745,
+          0
+        ],
+        [
+          10.5710189,
+          45.5474144,
+          0
+        ],
+        [
+          10.5706983,
+          45.5471289,
+          0
+        ],
+        [
+          10.5705219,
+          45.5469467,
+          0
+        ],
+        [
+          10.5699021,
+          45.5465707,
+          0
+        ]
+      ]
+    ]
+  }
+}

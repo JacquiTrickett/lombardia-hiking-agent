@@ -1,0 +1,45 @@
+# Project findings
+
+## Question and main finding
+
+I wanted to find out whether a hiking agent could turn an everyday request into a list of hikes that meet the user's criteria. [Project plan](plan.md)
+
+For my main test, I asked for hikes on 6 December 2026 within 25 km by road of Bergamo railway station, with a whole-hike limit of 8 km and 400 m of ascent, and a CAI grade of T or E. **San Giorgio was the only confirmed match in the saved driving evidence.** It was about 17.4 km away by road and the hike was a 3.8 km loop with 75 m of ascent, graded CAI T. [Guided results, `src/04c_filter_road_routes.py`](results/session_3/guided/04c_road_route_results.md) · [Autonomous results, `autonomous-run/src/analyze_bergamo.py`](autonomous-run/results/recommendation.md)
+
+## Data and method
+
+The saved Lombardia catalogue contains 1,436 OSM2CAI trail records. I kept the original JSON files intact and documented their fields, units and missing values in the data dictionary. The analysis joined matching trail records with saved OSRM car routes to documented starts. It used saved Open-Meteo forecasts when the trail and date matched. I checked the initial inventory in Finder and compared the first data report with two raw records, including one whose distance and ascent were missing. [Initial inspection, `src/01_inspect_raw_data.py`](results/01_raw_data_report.md) · [Data dictionary](data/README.md) · [Hand checks](report-log.md#session-1--first-report-and-hand-checks)
+
+The agent checked the grade and the limits for the whole outing, including the return. For a confirmed mapped loop, it used the recorded hiking totals once. For a verified same-path out-and-back, it doubled the one-way distance and added the outbound ascent and descent, because the descent becomes ascent on the return. A candidate stayed unconfirmed if the saved evidence could not establish a necessary measurement, trailhead or driving route. The road cap was inclusive and applied before rounding. The agent counted confirmed matches before ranking and shortlisting them by driving distance. Forecast evidence informed timing advice separately from eligibility. [Approved request](results/session_3/guided/request.md) · [Method and analysis choices](autonomous-run/results/choices.md)
+
+## Guided run, autonomous run and manual verification
+
+I approved the guided work in steps. I chose to apply limits to the whole hike, measure travel by road to a documented start, and report estimated driving time separately. For the autonomous run, I supplied the same catalogue, request and saved routing and forecast evidence in a separate project. The agent chose its filter order, geometry checks, ranking tie-breaks and replay method. The guided analysis used a geographic screen before verifying trailheads. The autonomous analysis carried its hiking candidates directly to the trailhead evidence check. Both found the same final match, while their intermediate counts differed. The reflection explains why that distinction mattered. [Session log](report-log.md#session-3-guided-run) · [Comparison](autonomous-run/results/comparison.md) · [Autonomous decisions](autonomous-run/results/choices.md)
+
+I recomputed the main count by hand. I opened the two raw records linked to the saved driving destinations and verified that both were marked as round trips and met the grade, hike length and ascent limits. I then compared the saved distances in metres with the 25,000 m cap. San Giorgio passed at 17,401.6 m. Spinone al Lago exceeded it at 25,210.8 m. My count was one. A repeat in a fresh chat reproduced the count and recommendation, and the saved automated cross-check reproduced the eligible IDs and their order. [Manual calculation](report-log.md#manual-calculation-completed) · [Recalculation, `src/06_verify_bergamo_scenarios.py`](results/session_4/bergamo_checks.md) · [Fresh-chat evidence](autonomous-run/results/run_evidence.md#verification-for-the-6-december-request)
+
+The saved San Giorgio forecast predicted dry conditions and better visibility late in the morning than in the afternoon. The guided run suggested 10:00–12:00, and the autonomous run suggested around 11:00. Both recommendations depended on actual visibility and footing. The weather evidence refined the timing while the count stayed at one. [Guided weather assessment, `src/05_report_weather.py`](results/session_3/guided/05_weather_assessment.md) · [Autonomous forecast interpretation](autonomous-run/results/recommendation.md#forecast-and-timing)
+
+## Comparison with a road-distance baseline
+
+As a supporting test, I expected checking the user's limits before ranking to produce fewer unsuitable suggestions than ranking by road distance alone. I asked Codex to compare the two methods on the same saved Bergamo candidates, with the same evidence and a shortlist limit of three. The comparison script checked every returned suggestion against the scenario limits and counted a suggestion once if it broke any limit. [Comparison table and generating script, `src/11_compare_saved_bergamo.py`](results/session_4/saved_bergamo_comparison/comparison.md)
+
+| Road cap / whole-hike cap | Road-distance baseline | Constraint-first agent |
+| --- | --- | --- |
+| 25 km / 8 km | 1 of 2 violated a limit. Spinone was too far by road. | San Giorgio only. 0 of 1 violated a limit. |
+| 15 km / 8 km | 2 of 2 violated the road limit. | No confirmed match. The violation rate is undefined for the empty list. |
+| 26 km / 3.7 km | 1 of 2 violated a limit. San Giorgio's hike was too long. | Spinone only. 0 of 1 violated a limit. |
+
+Across the three scenarios, the baseline returned four violating suggestions out of six and the agent returned zero out of two. Both methods included a valid hike in both scenarios where one existed. The result supports the predicted improvement in constraint compliance for this fixed pool. Because both candidates fit within the shortlist size, the comparison did not test how the methods would discover or rank suitable hikes in a larger routed pool. [Numerical audit and source hashes](results/session_4/saved_bergamo_comparison/comparison.json)
+
+## Follow-ups and coverage
+
+The scenario tests exercised missing inputs, inclusive limits, return-leg arithmetic, incomplete measurements, difficulty language and forecast coverage. For example, the missing-origin case prompted a clarification, and an exact 3.8 km cap included San Giorgio. A follow-up changing only the hiking limit to 3.7 km preserved the original driving cap and returned zero confirmed matches. In a separate handoff test, the fresh chat with only a request to change the road cap asked for the missing trip details. The chat directed to the saved summary used the original settings with a 26 km cap and returned San Giorgio and Spinone in driving-distance order. [Scenario evidence](report-log.md#session-4-bergamo-prompt-tests) · [Exact-limit replay, `src/07_hiking_agent.py`](results/bergamo-3.8km/search.txt) · [Handoff audit, `src/12_bergamo_26km.py`](results/session_4/bergamo-26km/audit.json)
+
+The original Lecco request correctly left road eligibility unconfirmed because the existing snapshot started in Bergamo. I then supplied a separate Lecco snapshot for one documented candidate, CAI 902. The new run confirmed the mapped out-and-back under the supplied limits. A later location- and date-matched forecast changed the advice from weather unknown to a conditional 10:00–11:00 start window, with the original eligibility count preserved. The separate parking approach had no measured ascent, so parking-to-parking ascent remained unconfirmed. [Original Lecco test](results/lecco-25km/request.md) · [Saved Lecco search, `src/07_hiking_agent.py` and `src/lecco_saved_search.py`](results/session_4/lecco-origin/report.md) · [Weather assessment, `src/10_lecco_weather_followup.py`](results/session_4/lecco-origin/weather-follow-up/assessment.json)
+
+## Conclusion
+
+The prototype answered the main request with a checkable result, and filtering before ranking improved constraint compliance on the saved candidates. The follow-ups showed how the agent could use a saved summary and location-matched evidence while retaining trip limits. The evidence supports results for the supplied routing snapshots. Catalogue records lacking verified starts or drives remain unconfirmed, and the point forecasts leave footing, passability and local conditions uncertain. [Final verification](autonomous-run/results/verification.txt) · [One-page reflection](reflection.pdf) · [Error analysis](mistakes.md)
+
+After the evaluation, I added live searches for the two documented Bergamo trailheads. The agent can fetch a fresh car route from the user's starting point and a forecast for the shortlisted trailheads on the requested date. Codex tested the combined lookup from the public Spinone al Lago town hall pin. The analysis above uses the original saved routing and forecast evidence. [Live search extension and verification](report-log.md#post-evaluation-extension--fresh-driving-estimates-and-weather-together)

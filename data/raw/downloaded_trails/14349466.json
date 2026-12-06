@@ -1,0 +1,135 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 18316,
+    "relation_id": 14349466,
+    "source": "survey:CAI;Comune di Angera",
+    "cai_scale": "T",
+    "from": "Via Bruschera",
+    "to": "Innesto con sentiero 613",
+    "ref": "613C",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/18316",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-10-27 13:47:42",
+    "itinerary": [],
+    "name": "613C Sentiero Oasi della Bruschera - Variante C",
+    "ascent": 3,
+    "ele_to": 202,
+    "layers": [
+      4
+    ],
+    "osm_id": 14349466,
+    "descent": 0,
+    "ele_max": 202,
+    "ele_min": 197,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.5,
+    "ele_from": 199,
+    "roundtrip": null,
+    "description": "",
+    "taxonomy_where": {
+      "R45991": {
+        "en": "Angera",
+        "it": "Angera"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2022-12-01"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          8.5902741,
+          45.7683543,
+          0
+        ],
+        [
+          8.5901891,
+          45.768484,
+          0
+        ],
+        [
+          8.5898324,
+          45.768619,
+          0
+        ],
+        [
+          8.5894196,
+          45.768615,
+          0
+        ],
+        [
+          8.5889019,
+          45.7686281,
+          0
+        ],
+        [
+          8.5883358,
+          45.7686474,
+          0
+        ],
+        [
+          8.5878253,
+          45.768723,
+          0
+        ],
+        [
+          8.5873052,
+          45.7687892,
+          0
+        ],
+        [
+          8.5868538,
+          45.7688499,
+          0
+        ],
+        [
+          8.5866737,
+          45.7690979,
+          0
+        ]
+      ],
+      [
+        [
+          8.5902741,
+          45.7683543,
+          0
+        ],
+        [
+          8.5907236,
+          45.7678972,
+          0
+        ],
+        [
+          8.5911118,
+          45.7674839,
+          0
+        ]
+      ],
+      [
+        [
+          8.5911118,
+          45.7674839,
+          0
+        ],
+        [
+          8.5910185,
+          45.7674204,
+          0
+        ],
+        [
+          8.5907509,
+          45.7671169,
+          0
+        ]
+      ]
+    ]
+  }
+}

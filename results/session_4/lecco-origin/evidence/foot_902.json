@@ -1,0 +1,48 @@
+{
+  "provider": "FOSSGIS OSRM using OpenStreetMap",
+  "profile": "foot",
+  "purpose": "Separate walk from the snapped car endpoint to the recorded start of CAI 902",
+  "trail_id": "14597941",
+  "url": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/9.427847,45.862987;9.4280777,45.8626365?steps=false&overview=false",
+  "retrieved_at": "2026-12-05T12:11:44+01:00",
+  "response": {
+    "code": "Ok",
+    "routes": [
+      {
+        "legs": [
+          {
+            "steps": [],
+            "weight": 9.29,
+            "summary": "",
+            "duration": 74.3,
+            "distance": 92.9
+          }
+        ],
+        "weight_name": "routability",
+        "weight": 9.29,
+        "duration": 74.3,
+        "distance": 92.9
+      }
+    ],
+    "waypoints": [
+      {
+        "hint": "R-uOg1kkKYaVAAAAAAAAAAAAAAAAAAAAzfduQQAAAAAAAAAAAAAAAHcAAAAAAAAAAAAAAAAAAAB4AAAAh9uPAEvQuwKH248AS9C7AgAA3xUAAAAARrUlhlokKYYmAAAAAAAAAAAAAAAAAAAAwrBzQAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAB4AAAAh9uPAEvQuwKH248AS9C7AgAAzwoAAAAA",
+        "location": [
+          9.427847,
+          45.862987
+        ],
+        "name": "",
+        "distance": 0
+      },
+      {
+        "hint": "QeuOg0vrjoMAAAAAsAEAAAAAAAAAAAAAAAAAAHnpLEIAAAAAAAAAAAAAAABaAQAAAAAAAAAAAAB4AAAAbtyPAO3OuwJu3I8A7c67AgAAjwQAAAAA5B53gz_rjoNpAQAAAAAAALkEAAAAAAAAtMVmQQAAAACod0FCAAAAACMAAAAAAAAAdAAAAAAAAAB4AAAAbtyPAO3OuwJu3I8A7c67AgoALxQAAAAAQOuOg2TrjoMAAAAAJwEAAAAAAACRAAAAAAAAAOTi60EAAAAAcUFnQQAAAADsAAAAAAAAAHQAAAB4AAAAbtyPAO3OuwJu3I8A7c67AgAAzw8AAAAA",
+        "location": [
+          9.428078,
+          45.862637
+        ],
+        "name": "",
+        "distance": 0
+      }
+    ]
+  }
+}

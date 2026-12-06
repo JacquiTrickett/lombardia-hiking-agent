@@ -1,0 +1,165 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 11397,
+    "relation_id": 7997557,
+    "source": "survey:CAI",
+    "cai_scale": "EE",
+    "from": "Ruer de la Saetta",
+    "to": "Monte Forametto",
+    "ref": "287A",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/11397",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-10-27 13:43:01",
+    "itinerary": [],
+    "name": "Sentiero del Termen",
+    "ascent": 0,
+    "ele_to": 1134,
+    "layers": [
+      4
+    ],
+    "osm_id": 7997557,
+    "descent": 157,
+    "ele_max": 1295,
+    "ele_min": 1134,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.4,
+    "ele_from": 1291,
+    "roundtrip": "no",
+    "description": "Antico sentiero di confine con presenza di \"termèn\" o pietre di confine.",
+    "taxonomy_where": {
+      "R45494": {
+        "de": "Hildebrandsburg",
+        "it": "Gardone Riviera"
+      },
+      "R45559": {
+        "en": "Vobarno",
+        "it": "Vobarno"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 30,
+    "validation_date": "2023-01-04"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          10.5323476,
+          45.6752105,
+          0
+        ],
+        [
+          10.5322232,
+          45.6751712,
+          0
+        ],
+        [
+          10.5322115,
+          45.6751046,
+          0
+        ],
+        [
+          10.5320321,
+          45.6750277,
+          0
+        ],
+        [
+          10.5321162,
+          45.6749045,
+          0
+        ],
+        [
+          10.5323995,
+          45.6748382,
+          0
+        ],
+        [
+          10.5325665,
+          45.6747993,
+          0
+        ],
+        [
+          10.5327553,
+          45.6747325,
+          0
+        ],
+        [
+          10.532847,
+          45.6746429,
+          0
+        ],
+        [
+          10.5331262,
+          45.6745227,
+          0
+        ],
+        [
+          10.533294,
+          45.674351,
+          0
+        ],
+        [
+          10.5331008,
+          45.6741079,
+          0
+        ],
+        [
+          10.5332095,
+          45.6737052,
+          0
+        ],
+        [
+          10.5332367,
+          45.6734823,
+          0
+        ],
+        [
+          10.533459,
+          45.6733447,
+          0
+        ],
+        [
+          10.5335743,
+          45.6731225,
+          0
+        ],
+        [
+          10.5338765,
+          45.6729116,
+          0
+        ],
+        [
+          10.533928,
+          45.6727267,
+          0
+        ],
+        [
+          10.5340446,
+          45.6725815,
+          0
+        ],
+        [
+          10.5341002,
+          45.6724561,
+          0
+        ],
+        [
+          10.5341409,
+          45.6722874,
+          0
+        ],
+        [
+          10.5342428,
+          45.6721551,
+          0
+        ]
+      ]
+    ]
+  }
+}

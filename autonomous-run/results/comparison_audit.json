@@ -1,0 +1,108 @@
+{
+  "autonomous_eligible_ids": [
+    "12496778"
+  ],
+  "autonomous_hiking_passes": 119,
+  "autonomous_only_hiking_pass_ids": [],
+  "guided_eligible_ids": [
+    "12496778"
+  ],
+  "guided_geographic_pass_ids": [
+    "12247074",
+    "12252749",
+    "12496778"
+  ],
+  "guided_hiking_passes": 134,
+  "guided_hiking_passes_outside_geographic_screen": 131,
+  "guided_only_hiking_passes": [
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "11092843"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "12275702"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "12900130"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "14047739"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "14458952"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "14714406"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "15003444"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "15713902"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "2858428"
+    },
+    {
+      "autonomous_reason": "trace does not establish an outbound path between two termini",
+      "id": "4225834"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "5370008"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "5370009"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "5402071"
+    },
+    {
+      "autonomous_reason": "trace does not establish an outbound path between two termini",
+      "id": "8042203"
+    },
+    {
+      "autonomous_reason": "trace does not establish a complete mapped loop",
+      "id": "8899522"
+    }
+  ],
+  "guided_only_hiking_passes_by_reason": {
+    "trace does not establish a complete mapped loop": 13,
+    "trace does not establish an outbound path between two termini": 2
+  },
+  "guided_reports_reproduced": [
+    "04_filter_results.md",
+    "04b_trailhead_verification.md",
+    "04c_road_route_results.md",
+    "05_weather_assessment.md"
+  ],
+  "identical_catalogue_rows": 1436,
+  "road_options_m_and_s": {
+    "12252749": [
+      [
+        25210.8,
+        2055.6
+      ],
+      [
+        25210.8,
+        2055.6
+      ]
+    ],
+    "12496778": [
+      [
+        17401.6,
+        1332.1
+      ]
+    ]
+  }
+}

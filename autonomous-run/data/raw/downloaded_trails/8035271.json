@@ -1,0 +1,141 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 3629,
+    "relation_id": 8035271,
+    "source": "survey:CAI",
+    "cai_scale": "E",
+    "from": "Pontesela - Vla di Campei",
+    "to": "Persenio",
+    "ref": "222A",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/3629",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-10-27 13:49:25",
+    "itinerary": [],
+    "name": "Pontesela - Persenio",
+    "ascent": 15,
+    "ele_to": 618,
+    "layers": [
+      4
+    ],
+    "osm_id": 8035271,
+    "descent": 1,
+    "ele_max": 646,
+    "ele_min": 606,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.4,
+    "ele_from": 605,
+    "roundtrip": "no",
+    "description": "",
+    "taxonomy_where": {
+      "R45645": {
+        "en": "Toscolano Maderno",
+        "it": "Toscolano Maderno"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2023-03-11"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          10.5869482,
+          45.6886147,
+          0
+        ],
+        [
+          10.5874387,
+          45.6886308,
+          0
+        ],
+        [
+          10.5879104,
+          45.6888264,
+          0
+        ],
+        [
+          10.5883261,
+          45.6889487,
+          0
+        ],
+        [
+          10.5889872,
+          45.6890146,
+          0
+        ],
+        [
+          10.5891917,
+          45.6890231,
+          0
+        ],
+        [
+          10.5894384,
+          45.6891505,
+          0
+        ],
+        [
+          10.5898783,
+          45.6893154,
+          0
+        ],
+        [
+          10.590133,
+          45.689371,
+          0
+        ],
+        [
+          10.5902216,
+          45.6893904,
+          0
+        ],
+        [
+          10.5905542,
+          45.6894053,
+          0
+        ],
+        [
+          10.5909695,
+          45.689517,
+          0
+        ],
+        [
+          10.5913368,
+          45.6895747,
+          0
+        ],
+        [
+          10.5914124,
+          45.6896102,
+          0
+        ],
+        [
+          10.5914125,
+          45.6896826,
+          0
+        ],
+        [
+          10.5913693,
+          45.6897289,
+          0
+        ],
+        [
+          10.5913363,
+          45.6897588,
+          0
+        ],
+        [
+          10.5912717,
+          45.6897997,
+          0
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 13995,
+    "relation_id": 14597997,
+    "source": "survey:CAI;REL",
+    "cai_scale": "T",
+    "from": "Via Poggi",
+    "to": "Innesto sentiero 903",
+    "ref": "9033",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/13995",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-12-04 14:00:55",
+    "itinerary": [],
+    "name": {
+      "it": "903_3 - Via Poggi - Innesto sentiero 903"
+    },
+    "ascent": 1,
+    "ele_to": 448,
+    "layers": [
+      4
+    ],
+    "osm_id": 14597997,
+    "descent": 44,
+    "ele_max": 497,
+    "ele_min": 448,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.4,
+    "ele_from": 491,
+    "roundtrip": null,
+    "searchable": "{it:903_3 - Via Poggi - Innesto sentiero 903} ",
+    "description": "",
+    "taxonomy_where": {
+      "R46229": {
+        "de": "Leck",
+        "es": "Lecco",
+        "fr": "Lecco",
+        "it": "Lecco"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2025-12-04"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          9.4253082,
+          45.8581641,
+          0
+        ],
+        [
+          9.4251675,
+          45.8582675,
+          0
+        ],
+        [
+          9.4248895,
+          45.8583147,
+          0
+        ],
+        [
+          9.4246928,
+          45.8583336,
+          0
+        ],
+        [
+          9.4244826,
+          45.8583195,
+          0
+        ],
+        [
+          9.4240487,
+          45.8582959,
+          0
+        ],
+        [
+          9.4237164,
+          45.8583053,
+          0
+        ],
+        [
+          9.4233977,
+          45.8583856,
+          0
+        ],
+        [
+          9.4232418,
+          45.85848,
+          0
+        ],
+        [
+          9.4229439,
+          45.8586735,
+          0
+        ],
+        [
+          9.4224923,
+          45.8587966,
+          0
+        ],
+        [
+          9.4224261,
+          45.8588283,
+          0
+        ],
+        [
+          9.4222459,
+          45.8589147,
+          0
+        ],
+        [
+          9.422169,
+          45.8589836,
+          0
+        ],
+        [
+          9.4220605,
+          45.859109,
+          0
+        ],
+        [
+          9.4216571,
+          45.8595011,
+          0
+        ],
+        [
+          9.4216974,
+          45.8595599,
+          0
+        ],
+        [
+          9.4217476,
+          45.8596106,
+          0
+        ],
+        [
+          9.42177,
+          45.8596714,
+          0
+        ],
+        [
+          9.421174,
+          45.860067,
+          0
+        ]
+      ]
+    ]
+  }
+}

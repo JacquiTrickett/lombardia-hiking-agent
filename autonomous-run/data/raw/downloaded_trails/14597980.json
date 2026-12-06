@@ -1,0 +1,161 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 23684,
+    "relation_id": 14597980,
+    "source": "survey:CAI;REL",
+    "cai_scale": "EE",
+    "from": "Pian Serrada",
+    "to": "Innesto sentiero 901",
+    "ref": "9017",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/23684",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2026-10-16 10:31:52",
+    "itinerary": [],
+    "name": {
+      "it": "901_7 - Pian Serrada - Innesto sentiero 901"
+    },
+    "ascent": 0,
+    "ele_to": 1622,
+    "layers": [
+      4
+    ],
+    "osm_id": 14597980,
+    "descent": 0,
+    "ele_max": 1622,
+    "ele_min": 1534,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.1,
+    "ele_from": 1622,
+    "roundtrip": null,
+    "searchable": "{it:901_7 - Pian Serrada - Innesto sentiero 901} ",
+    "description": "",
+    "taxonomy_where": {
+      "R46229": {
+        "de": "Leck",
+        "es": "Lecco",
+        "fr": "Lecco",
+        "it": "Lecco"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2025-12-04"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          9.4655448,
+          45.8556557,
+          0
+        ],
+        [
+          9.4655946,
+          45.8556202,
+          0
+        ],
+        [
+          9.4656954,
+          45.855572,
+          0
+        ],
+        [
+          9.4657839,
+          45.8555154,
+          0
+        ],
+        [
+          9.4658127,
+          45.8554105,
+          0
+        ],
+        [
+          9.465857,
+          45.8553658,
+          0
+        ],
+        [
+          9.4658716,
+          45.855295,
+          0
+        ],
+        [
+          9.4660097,
+          45.8551453,
+          0
+        ],
+        [
+          9.466114,
+          45.8550815,
+          0
+        ],
+        [
+          9.466205,
+          45.8550098,
+          0
+        ],
+        [
+          9.4662727,
+          45.8549323,
+          0
+        ],
+        [
+          9.4663024,
+          45.8548754,
+          0
+        ],
+        [
+          9.4663605,
+          45.8548598,
+          0
+        ],
+        [
+          9.4663954,
+          45.8549027,
+          0
+        ],
+        [
+          9.4664329,
+          45.8549009,
+          0
+        ],
+        [
+          9.4664732,
+          45.854884,
+          0
+        ],
+        [
+          9.4665134,
+          45.8548896,
+          0
+        ],
+        [
+          9.4665268,
+          45.8549177,
+          0
+        ],
+        [
+          9.4665322,
+          45.8549513,
+          0
+        ],
+        [
+          9.4665644,
+          45.8549569,
+          0
+        ],
+        [
+          9.4666137,
+          45.8549511,
+          0
+        ]
+      ]
+    ]
+  }
+}

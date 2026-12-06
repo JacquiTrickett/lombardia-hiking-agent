@@ -1,0 +1,116 @@
+{
+  "generator": "src/07_hiking_agent.py with src/lecco_saved_search.py",
+  "request": {
+    "activity": "['hiking']",
+    "difficulty": "['T', 'E']",
+    "ferrata_grade": "[]",
+    "ferrata_ready": "False",
+    "origin": "Lecco railway station",
+    "date": "2026-12-06",
+    "road_km": "25.0",
+    "hike_km": "8.0",
+    "ascent_m": "400.0",
+    "evidence_dir": "results/session_4/lecco-origin/evidence",
+    "same_path_return": "True"
+  },
+  "choices": [
+    "Hiking; CAI T and E as separately supplied grades",
+    "Only documented Lecco car/foot evidence and matching raw record",
+    "Every consecutive longitude/latitude pair is an edge; shared vertices join",
+    "Require a connected simple path using every recorded edge occurrence",
+    "Explicit same-path return; distance doubled, ascent plus descent",
+    "Access walk separate; its ascent and parking-to-parking ascent unknown",
+    "Rank by road distance, then whole-hike distance, then trail ID",
+    "No saved forecast: weather unknown; no live data; deterministic, no random draws"
+  ],
+  "counts": [
+    {
+      "reason": "Saved car destinations joined to matching raw and foot records",
+      "rows": 1
+    },
+    {
+      "reason": "Selected hiking grades",
+      "rows": 1
+    },
+    {
+      "reason": "Continuous unbranched same-path itinerary verified",
+      "rows": 1
+    },
+    {
+      "reason": "Whole mapped hike meets distance and ascent caps",
+      "rows": 1
+    },
+    {
+      "reason": "Within saved road-distance cap",
+      "rows": 1
+    }
+  ],
+  "confirmed_matches": 1,
+  "eligible_ids": [
+    "14597941"
+  ],
+  "shortlist_ids": [
+    "14597941"
+  ],
+  "candidates": [
+    {
+      "trail_id": "14597941",
+      "ref": "902",
+      "grade": "T",
+      "start_name": "Piazzale funivia",
+      "end_name": "Campo de' Boi - La Madonnina",
+      "mapped_start": [
+        9.4280777,
+        45.8626365
+      ],
+      "mapped_end": [
+        9.4342762,
+        45.8503596
+      ],
+      "segment_count": 15,
+      "vertices": 126,
+      "connected_vertices": 126,
+      "edge_occurrences": 125,
+      "distinct_edges": 125,
+      "edge_multiplicity": {
+        "1": 125
+      },
+      "terminals": [
+        [
+          9.4280777,
+          45.8626365
+        ],
+        [
+          9.4342762,
+          45.8503596
+        ]
+      ],
+      "branch_vertices": 0,
+      "path_verified": true,
+      "mapped_one_way_km": 2.3,
+      "outbound_ascent_m": 174,
+      "outbound_descent_m": 72,
+      "whole_hike_km": 4.6,
+      "whole_hike_ascent_m": 246,
+      "road_km": 6.5679,
+      "drive_minutes": 14.356666666666666,
+      "road_end": [
+        9.427847,
+        45.862987
+      ],
+      "access_one_way_m": 92.9,
+      "access_one_way_seconds": 74.3,
+      "access_return_ascent_m": null,
+      "walking_with_access_km": 4.7858,
+      "weather": "unknown",
+      "forecast_date": "2026-12-06",
+      "sources": [
+        "results/session_4/lecco-origin/evidence/README.md",
+        "results/session_4/lecco-origin/evidence/car_902.json",
+        "results/session_4/lecco-origin/evidence/foot_902.json",
+        "data/raw/downloaded_trails/14597941.json"
+      ]
+    }
+  ],
+  "verification": "Membership, count and ranking assertions passed"
+}

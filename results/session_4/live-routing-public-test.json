@@ -1,0 +1,78 @@
+{
+  "provider": "FOSSGIS OSRM using OpenStreetMap",
+  "origin": {
+    "name": "Spinone al Lago town hall",
+    "longitude_latitude": [
+      9.919283,
+      45.764133
+    ]
+  },
+  "destinations": [
+    {
+      "trail_id": "12496778",
+      "name": "San Giorgio loop (651A)",
+      "longitude_latitude": [
+        9.86688,
+        45.67907
+      ]
+    },
+    {
+      "trail_id": "12252749",
+      "name": "Spinone al Lago loop (605)",
+      "longitude_latitude": [
+        9.919283,
+        45.764133
+      ]
+    }
+  ],
+  "matrix": {
+    "url": "https://routing.openstreetmap.de/routed-car/table/v1/driving/9.9192830,45.7641330;9.8668800,45.6790700;9.9192830,45.7641330?sources=0&destinations=1%3B2&annotations=distance%2Cduration",
+    "retrieved_at": "2026-12-05T21:15:05.603371+00:00",
+    "response": {
+      "code": "Ok",
+      "distances": [
+        [
+          13436.6,
+          0
+        ]
+      ],
+      "destinations": [
+        {
+          "hint": "fl0ehIBdHoQ_AAAAAAAAAFIAAAAAAAAAACovQgAAAAAIp2NCAAAAAD8AAAAAAAAAUgAAAAAAAAAOKwEAgY6WANsBuQKAjpYA3gG5AgYAzxEAAAAA",
+          "location": [
+            9.866881,
+            45.679067
+          ],
+          "name": "",
+          "distance": 0.3424173958
+        },
+        {
+          "hint": "g_TAh05JTIwUAAAAFwAAADkAAAAAAAAAW8leQT9ucEHgfxdCAAAAABQAAAAXAAAAOQAAAAAAAAAOKwEAu1uXAFZOugIzW5cAJU66AgIAjwkAAAAA",
+          "location": [
+            9.919419,
+            45.764182
+          ],
+          "name": "Via Giuseppe Verdi",
+          "distance": 11.89736586
+        }
+      ],
+      "durations": [
+        [
+          1204.8,
+          0
+        ]
+      ],
+      "sources": [
+        {
+          "hint": "g_TAh05JTIwUAAAAFwAAADkAAAAAAAAAW8leQT9ucEHgfxdCAAAAABQAAAAXAAAAOQAAAAAAAAAOKwEAu1uXAFZOugIzW5cAJU66AgIAjwkAAAAA",
+          "location": [
+            9.919419,
+            45.764182
+          ],
+          "name": "Via Giuseppe Verdi",
+          "distance": 11.89736586
+        }
+      ]
+    }
+  }
+}

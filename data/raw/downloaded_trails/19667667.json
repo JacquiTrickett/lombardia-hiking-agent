@@ -1,0 +1,128 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 28914,
+    "relation_id": 19667667,
+    "source": "CAI Lecco;survey:CAI",
+    "cai_scale": "T",
+    "from": "Innesto percorso 904",
+    "to": "Falghera",
+    "ref": "9041",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/28914",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2026-10-16 10:58:58",
+    "itinerary": [],
+    "name": {
+      "it": "904_1 - Innesto percorso 904 - Falghera"
+    },
+    "ascent": 0,
+    "ele_to": 393,
+    "layers": [
+      4
+    ],
+    "osm_id": 19667667,
+    "descent": 1,
+    "ele_max": 402,
+    "ele_min": 382,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.1,
+    "ele_from": 394,
+    "roundtrip": null,
+    "searchable": "{it:904_1 - Innesto percorso 904 - Falghera} ",
+    "description": "",
+    "taxonomy_where": {
+      "R46229": {
+        "de": "Leck",
+        "es": "Lecco",
+        "fr": "Lecco",
+        "it": "Lecco"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2025-12-16"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          9.4170359,
+          45.8635662,
+          0
+        ],
+        [
+          9.4171819,
+          45.8634208,
+          0
+        ]
+      ],
+      [
+        [
+          9.4171819,
+          45.8634208,
+          0
+        ],
+        [
+          9.4170862,
+          45.8633191,
+          0
+        ],
+        [
+          9.4169554,
+          45.8632333,
+          0
+        ],
+        [
+          9.4168748,
+          45.8631053,
+          0
+        ],
+        [
+          9.4168321,
+          45.86303,
+          0
+        ],
+        [
+          9.4168723,
+          45.8629318,
+          0
+        ],
+        [
+          9.4168899,
+          45.8628565,
+          0
+        ],
+        [
+          9.4168421,
+          45.8627829,
+          0
+        ],
+        [
+          9.4167364,
+          45.8627303,
+          0
+        ],
+        [
+          9.4166458,
+          45.8626795,
+          0
+        ],
+        [
+          9.4165898,
+          45.8625759,
+          0
+        ],
+        [
+          9.4165361,
+          45.8624778,
+          0
+        ]
+      ]
+    ]
+  }
+}

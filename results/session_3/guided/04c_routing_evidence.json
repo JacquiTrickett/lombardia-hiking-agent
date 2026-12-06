@@ -1,0 +1,123 @@
+{
+  "provider": "FOSSGIS OSRM car service using OpenStreetMap",
+  "origin": {
+    "name": "Bergamo railway station",
+    "longitude_latitude": [
+      9.67523,
+      45.691017
+    ]
+  },
+  "destinations": [
+    {
+      "trail_id": "12496778",
+      "name": "San Giorgio loop (651A)",
+      "longitude_latitude": [
+        9.86688,
+        45.67907
+      ]
+    },
+    {
+      "trail_id": "12252749",
+      "name": "Spinone al Lago loop (605)",
+      "longitude_latitude": [
+        9.919283,
+        45.764133
+      ]
+    }
+  ],
+  "matrix": {
+    "url": "https://routing.openstreetmap.de/routed-car/table/v1/driving/9.675230,45.691017;9.866880,45.679070;9.919283,45.764133?sources=0&destinations=1;2&annotations=distance,duration",
+    "retrieved_at": "2026-12-04T17:28:19+01:00",
+    "response": {
+      "code": "Ok",
+      "distances": [
+        [
+          17401.6,
+          25210.8
+        ]
+      ],
+      "destinations": [
+        {
+          "hint": "fl0ehIBdHoQ_AAAAAAAAAFIAAAAAAAAAACovQgAAAAAIp2NCAAAAAD8AAAAAAAAAUgAAAAAAAAAOKwEAgY6WANsBuQKAjpYA3gG5AgYAzxEAAAAA",
+          "location": [
+            9.866881,
+            45.679067
+          ],
+          "name": "",
+          "distance": 0.3424173958
+        },
+        {
+          "hint": "g_TAh05JTIwUAAAAFwAAADkAAAAAAAAAW8leQT9ucEHgfxdCAAAAABQAAAAXAAAAOQAAAAAAAAAOKwEAu1uXAFZOugIzW5cAJU66AgIAjwkAAAAA",
+          "location": [
+            9.919419,
+            45.764182
+          ],
+          "name": "Via Giuseppe Verdi",
+          "distance": 11.89736586
+        }
+      ],
+      "durations": [
+        [
+          1332.1,
+          2055.6
+        ]
+      ],
+      "sources": [
+        {
+          "hint": "aoL8hP___38AAAAABAAAAAYAAAAYAAAAAAAAAP-Hj0AiltdAMHXHQQAAAAAEAAAABgAAABgAAAAOKwEAZKGTAHMxuQLeoZMAiTC5AgIAzwMAAAAA",
+          "location": [
+            9.675108,
+            45.691251
+          ],
+          "name": "Piazzale Guglielmo Marconi",
+          "distance": 27.6906189
+        }
+      ]
+    }
+  },
+  "alternative_check": {
+    "trail_id": "12252749",
+    "url": "https://routing.openstreetmap.de/routed-car/route/v1/driving/9.675230,45.691017;9.919283,45.764133?alternatives=3&steps=false&overview=false",
+    "retrieved_at": "2026-12-04T17:28:56+01:00",
+    "response": {
+      "code": "Ok",
+      "routes": [
+        {
+          "legs": [
+            {
+              "steps": [],
+              "weight": 2055.6,
+              "summary": "",
+              "duration": 2055.6,
+              "distance": 25210.8
+            }
+          ],
+          "weight_name": "routability",
+          "weight": 2055.6,
+          "duration": 2055.6,
+          "distance": 25210.8
+        }
+      ],
+      "waypoints": [
+        {
+          "hint": "aoL8hP___38AAAAABAAAAAYAAAAYAAAAAAAAAP-Hj0AiltdAMHXHQQAAAAAEAAAABgAAABgAAAAOKwEAZKGTAHMxuQLeoZMAiTC5AgIAzwMAAAAA",
+          "location": [
+            9.675108,
+            45.691251
+          ],
+          "name": "Piazzale Guglielmo Marconi",
+          "distance": 27.6906189
+        },
+        {
+          "hint": "g_TAh05JTIwUAAAAFwAAADkAAAAAAAAAW8leQT9ucEHgfxdCAAAAABQAAAAXAAAAOQAAAAAAAAAOKwEAu1uXAFZOugIzW5cAJU66AgIAjwkAAAAA",
+          "location": [
+            9.919419,
+            45.764182
+          ],
+          "name": "Via Giuseppe Verdi",
+          "distance": 11.89736586
+        }
+      ]
+    }
+  }
+}

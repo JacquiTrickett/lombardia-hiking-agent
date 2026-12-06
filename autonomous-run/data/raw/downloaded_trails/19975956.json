@@ -1,0 +1,141 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 30539,
+    "relation_id": 19975956,
+    "source": "survey:CAI",
+    "cai_scale": "E",
+    "from": "Bocchetta di Noga",
+    "to": "Alpe Noresso di DAsio",
+    "ref": "617A",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/30539",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2026-02-13 21:11:03",
+    "itinerary": [],
+    "name": [],
+    "ascent": 760,
+    "ele_to": 1661,
+    "layers": [
+      4
+    ],
+    "osm_id": 19975956,
+    "descent": 27,
+    "ele_max": 1663,
+    "ele_min": 924,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 3.5,
+    "ele_from": 927,
+    "roundtrip": null,
+    "searchable": "",
+    "description": "",
+    "duration_forward": 135,
+    "duration_backward": 45,
+    "validation_date": "2026-02-13"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          9.0638894,
+          46.0532851,
+          0
+        ],
+        [
+          9.0638573,
+          46.0534611,
+          0
+        ],
+        [
+          9.0639981,
+          46.0535783,
+          0
+        ],
+        [
+          9.0641697,
+          46.0536954,
+          0
+        ],
+        [
+          9.0641557,
+          46.0538126,
+          0
+        ],
+        [
+          9.063984,
+          46.0537658,
+          0
+        ],
+        [
+          9.063939,
+          46.0538341,
+          0
+        ],
+        [
+          9.0637645,
+          46.0538165,
+          0
+        ],
+        [
+          9.0636716,
+          46.0538302,
+          0
+        ],
+        [
+          9.063559,
+          46.0539786,
+          0
+        ],
+        [
+          9.0633817,
+          46.0539005,
+          0
+        ],
+        [
+          9.0633001,
+          46.0538478,
+          0
+        ],
+        [
+          9.0630946,
+          46.0538224,
+          0
+        ],
+        [
+          9.0628188,
+          46.0537638,
+          0
+        ],
+        [
+          9.0626162,
+          46.0537638,
+          0
+        ],
+        [
+          9.0625262,
+          46.0537889,
+          0
+        ],
+        [
+          9.0624831,
+          46.053838,
+          0
+        ],
+        [
+          9.0624337,
+          46.0538832,
+          0
+        ],
+        [
+          9.0623349,
+          46.0539369,
+          0
+        ]
+      ]
+    ]
+  }
+}

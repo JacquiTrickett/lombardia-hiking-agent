@@ -1,0 +1,9 @@
+{
+  "model": "Codex, based on GPT-6; exact serving model identifier unavailable",
+  "prompt": "Find up to three hikes for 6 December 2026. Start from Lecco railway station, using the documented Via Sassi station-area road point as the driving reference. Allow up to 25 km by road. The whole hike, including any return, must be at most 8 km with at most 400 m of ascent. Use CAI difficulty T or E.\n\nUse only the saved evidence in `results/session_4/lecco-origin/evidence/` and the matching raw catalogue record. For CAI 902, assess the route from the mapped trailhead to the recorded endpoint and back along the same path. Verify that the saved trace supports that itinerary before calculating whole-hike totals. State where the drive ends and show the access walk separately. Report weather as unknown if there is no saved forecast for that trailhead and date.\n\nCount all confirmed matches within the saved Lecco routing evidence before showing the shortlist. Cite the evidence files you used.",
+  "command": "python3 src/07_hiking_agent.py --activity hiking --difficulty T --difficulty E --origin 'Lecco railway station' --date 2026-12-06 --road-km 25 --hike-km 8 --ascent-m 400 --evidence-dir results/session_4/lecco-origin/evidence --same-path-return",
+  "output_files": ["results/session_4/lecco-origin/assessment.json", "results/session_4/lecco-origin/report.md"],
+  "model_calls_in_processing": [],
+  "randomness": "Deterministic processing; no random draws or external model calls",
+  "scope": "Only the specified saved evidence and matching raw record supplied trail facts; repository instructions and processing code were also read. No live sources used. No plan or raw-data changes."
+}

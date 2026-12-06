@@ -1,0 +1,209 @@
+{
+  "origin": "Bergamo railway station",
+  "date": "2026-12-06",
+  "shortlist_limit": 3,
+  "allowed_grades": [
+    "T",
+    "E"
+  ],
+  "max_ascent_m": 400,
+  "scenarios": {
+    "A": {
+      "road_km": "25",
+      "hike_km": "8"
+    },
+    "B": {
+      "road_km": "15",
+      "hike_km": "8"
+    },
+    "C": {
+      "road_km": "26",
+      "hike_km": "3.7"
+    }
+  },
+  "sources_sha256": {
+    "results/session_3/guided/04c_routing_evidence.json": "966d244e517333e3d474f008c1d51426b32fe3e549b395b6f672e80384f62590",
+    "data/raw/downloaded_trails/12496778.json": "96eda7c1f82e3524c3f511fbae75d09c25b538ab1cfe77cfa9e0c666eb4a0de4",
+    "data/raw/downloaded_trails/12252749.json": "6d892545e513dabf14e6ac4fd08612d49fba2faf47b64741cedf0a115da1caab"
+  },
+  "candidates": [
+    {
+      "id": "12496778",
+      "name": "San Giorgio loop (651A)",
+      "road_km": "17.4016",
+      "drive_minutes": "22.20166666666666666666666667",
+      "hike_km": "3.8",
+      "ascent_m": 75,
+      "grade": "T",
+      "geometry": {
+        "connected": true,
+        "all_vertex_degrees_two": true,
+        "vertices": 189,
+        "recorded_edges": 189,
+        "edge_multiplicity_histogram": {
+          "1": 189
+        }
+      }
+    },
+    {
+      "id": "12252749",
+      "name": "Spinone al Lago loop (605)",
+      "road_km": "25.2108",
+      "drive_minutes": "34.26",
+      "hike_km": "3.6",
+      "ascent_m": 275,
+      "grade": "E",
+      "geometry": {
+        "connected": true,
+        "all_vertex_degrees_two": true,
+        "vertices": 295,
+        "recorded_edges": 295,
+        "edge_multiplicity_histogram": {
+          "1": 295
+        }
+      }
+    }
+  ],
+  "results": [
+    {
+      "scenario": "A",
+      "method": "Baseline",
+      "confirmed_matches": 1,
+      "returned": [
+        {
+          "id": "12496778",
+          "name": "San Giorgio loop (651A)",
+          "violations": []
+        },
+        {
+          "id": "12252749",
+          "name": "Spinone al Lago loop (605)",
+          "violations": [
+            "road 25.2108 km > 25 km"
+          ]
+        }
+      ],
+      "returned_count": 2,
+      "violating_count": 1,
+      "violation_rate_percent": 50.0,
+      "valid_returned_count": 1,
+      "found_valid_when_exists": true
+    },
+    {
+      "scenario": "A",
+      "method": "Hiking agent",
+      "confirmed_matches": 1,
+      "returned": [
+        {
+          "id": "12496778",
+          "name": "San Giorgio loop (651A)",
+          "violations": []
+        }
+      ],
+      "returned_count": 1,
+      "violating_count": 0,
+      "violation_rate_percent": 0.0,
+      "valid_returned_count": 1,
+      "found_valid_when_exists": true
+    },
+    {
+      "scenario": "B",
+      "method": "Baseline",
+      "confirmed_matches": 0,
+      "returned": [
+        {
+          "id": "12496778",
+          "name": "San Giorgio loop (651A)",
+          "violations": [
+            "road 17.4016 km > 15 km"
+          ]
+        },
+        {
+          "id": "12252749",
+          "name": "Spinone al Lago loop (605)",
+          "violations": [
+            "road 25.2108 km > 15 km"
+          ]
+        }
+      ],
+      "returned_count": 2,
+      "violating_count": 2,
+      "violation_rate_percent": 100.0,
+      "valid_returned_count": 0,
+      "found_valid_when_exists": null
+    },
+    {
+      "scenario": "B",
+      "method": "Hiking agent",
+      "confirmed_matches": 0,
+      "returned": [],
+      "returned_count": 0,
+      "violating_count": 0,
+      "violation_rate_percent": null,
+      "valid_returned_count": 0,
+      "found_valid_when_exists": null
+    },
+    {
+      "scenario": "C",
+      "method": "Baseline",
+      "confirmed_matches": 1,
+      "returned": [
+        {
+          "id": "12496778",
+          "name": "San Giorgio loop (651A)",
+          "violations": [
+            "whole hike 3.8 km > 3.7 km"
+          ]
+        },
+        {
+          "id": "12252749",
+          "name": "Spinone al Lago loop (605)",
+          "violations": []
+        }
+      ],
+      "returned_count": 2,
+      "violating_count": 1,
+      "violation_rate_percent": 50.0,
+      "valid_returned_count": 1,
+      "found_valid_when_exists": true
+    },
+    {
+      "scenario": "C",
+      "method": "Hiking agent",
+      "confirmed_matches": 1,
+      "returned": [
+        {
+          "id": "12252749",
+          "name": "Spinone al Lago loop (605)",
+          "violations": []
+        }
+      ],
+      "returned_count": 1,
+      "violating_count": 0,
+      "violation_rate_percent": 0.0,
+      "valid_returned_count": 1,
+      "found_valid_when_exists": true
+    }
+  ],
+  "filter_log": [
+    "Destination-ID join: 2 rows; no unmatched rows.",
+    "A: CAI T/E: 2 remain of 2; 0 removed.",
+    "A: whole hike <= 8 km: 2 remain of 2; 0 removed.",
+    "A: ascent <= 400 m: 2 remain of 2; 0 removed.",
+    "A: road <= 25 km: 1 remain of 2; 1 removed.",
+    "A Baseline: shortlist cap 3: 2 of 2.",
+    "A Hiking agent: shortlist cap 3: 1 of 1.",
+    "B: CAI T/E: 2 remain of 2; 0 removed.",
+    "B: whole hike <= 8 km: 2 remain of 2; 0 removed.",
+    "B: ascent <= 400 m: 2 remain of 2; 0 removed.",
+    "B: road <= 15 km: 0 remain of 2; 2 removed.",
+    "B Baseline: shortlist cap 3: 2 of 2.",
+    "B Hiking agent: shortlist cap 3: 0 of 0.",
+    "C: CAI T/E: 2 remain of 2; 0 removed.",
+    "C: whole hike <= 3.7 km: 1 remain of 2; 1 removed.",
+    "C: ascent <= 400 m: 1 remain of 1; 0 removed.",
+    "C: road <= 26 km: 1 remain of 1; 0 removed.",
+    "C Baseline: shortlist cap 3: 2 of 2.",
+    "C Hiking agent: shortlist cap 3: 1 of 1."
+  ]
+}

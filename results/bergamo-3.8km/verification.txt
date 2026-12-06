@@ -1,0 +1,10 @@
+2 saved trailheads have station-to-start routing entries.
+12496778 San Giorgio loop (651A): 189 saved edge occurrences form a connected closed walk. CAI T, 3.8 km whole hike, 75 m ascent, 17401.6 m by road, 1332.1 s estimated drive.
+12252749 Spinone al Lago loop (605): 295 saved edge occurrences form a connected closed walk. CAI E, 3.6 km whole hike, 275 m ascent, 25210.8 m by road, 2055.6 s estimated drive.
+2 remain after checking CAI T or E.
+2 remain after checking complete mapped loop.
+2 remain after checking whole distance at most 3.8 km.
+2 remain after checking whole ascent at most 400 m.
+1 remain after checking road distance at most 25 km.
+Eligible membership, pre-shortlist count, and display order verified separately.
+Saved forecast matches the trailhead, local timezone, and date.

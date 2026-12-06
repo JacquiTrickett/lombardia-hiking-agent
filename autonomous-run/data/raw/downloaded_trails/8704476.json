@@ -1,0 +1,142 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": 16282,
+    "relation_id": 8704476,
+    "source": "survey:CAI",
+    "cai_scale": "E",
+    "from": "Valcerese",
+    "to": "Passo di Bestana",
+    "ref": "106B",
+    "public_page": "https://osm2cai.cai.it/hiking-route/id/16282",
+    "sda": 4,
+    "issues_status": "sconosciuto",
+    "issues_description": "",
+    "issues_last_update": "",
+    "updated_at": "2025-10-27 13:48:56",
+    "itinerary": [],
+    "name": "Valcerese - Passo Bestana",
+    "ascent": 0,
+    "ele_to": 1265,
+    "layers": [
+      4
+    ],
+    "osm_id": 8704476,
+    "descent": 42,
+    "ele_max": 1308,
+    "ele_min": 1265,
+    "excerpt": "",
+    "network": "lwn",
+    "distance": 0.4,
+    "ele_from": 1306,
+    "roundtrip": null,
+    "description": "Ex 102 che collega il 106 a passo Bestana.",
+    "taxonomy_where": {
+      "R46118": {
+        "en": "Tremosine sul Garda",
+        "it": "Tremosine sul Garda"
+      },
+      "R46477": {
+        "en": "Ledro",
+        "it": "Ledro"
+      }
+    },
+    "duration_forward": 15,
+    "duration_backward": 15,
+    "validation_date": "2023-03-25"
+  },
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          10.75186,
+          45.833609,
+          0
+        ],
+        [
+          10.7522494,
+          45.8339319,
+          0
+        ],
+        [
+          10.7524077,
+          45.8339576,
+          0
+        ],
+        [
+          10.7525658,
+          45.8339202,
+          0
+        ],
+        [
+          10.7526495,
+          45.8339482,
+          0
+        ],
+        [
+          10.7528161,
+          45.8341074,
+          0
+        ],
+        [
+          10.753166,
+          45.8342726,
+          0
+        ],
+        [
+          10.7532615,
+          45.8343177,
+          0
+        ],
+        [
+          10.7536204,
+          45.8343746,
+          0
+        ],
+        [
+          10.7539258,
+          45.834424,
+          0
+        ],
+        [
+          10.7543608,
+          45.8344503,
+          0
+        ],
+        [
+          10.7546049,
+          45.8343846,
+          0
+        ]
+      ],
+      [
+        [
+          10.7546049,
+          45.8343846,
+          0
+        ],
+        [
+          10.7549442,
+          45.834595,
+          0
+        ],
+        [
+          10.7555418,
+          45.8346747,
+          0
+        ],
+        [
+          10.7557808,
+          45.8349735,
+          0
+        ],
+        [
+          10.7559638,
+          45.8355579,
+          0
+        ]
+      ]
+    ]
+  }
+}

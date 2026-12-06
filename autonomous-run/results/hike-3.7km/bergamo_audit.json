@@ -1,0 +1,341 @@
+{
+  "catalogue_rows": 1436,
+  "filters": [
+    {
+      "filter": "CAI T or E",
+      "before": 1436,
+      "removed": 176,
+      "remaining": 1260,
+      "reasons": {
+        "CAI difficulty outside T/E": 176
+      }
+    },
+    {
+      "filter": "Confirmed mapped route type",
+      "before": 1260,
+      "removed": 951,
+      "remaining": 309,
+      "reasons": {
+        "disconnected trace at stored vertices": 5,
+        "missing source loop flag": 904,
+        "trace does not establish a complete mapped loop": 38,
+        "trace does not establish an outbound path between two termini": 4
+      }
+    },
+    {
+      "filter": "Usable whole-hike distance",
+      "before": 309,
+      "removed": 2,
+      "remaining": 307,
+      "reasons": {
+        "missing or unusable mapped distance": 2
+      }
+    },
+    {
+      "filter": "Whole-hike distance at most 3.7 km",
+      "before": 307,
+      "removed": 217,
+      "remaining": 90,
+      "reasons": {
+        "whole hike exceeds distance limit": 217
+      }
+    },
+    {
+      "filter": "Usable whole-hike ascent",
+      "before": 90,
+      "removed": 0,
+      "remaining": 90,
+      "reasons": {}
+    },
+    {
+      "filter": "Whole-hike ascent at most 400 m",
+      "before": 90,
+      "removed": 2,
+      "remaining": 88,
+      "reasons": {
+        "whole hike exceeds ascent limit": 2
+      }
+    },
+    {
+      "filter": "Documented trailhead",
+      "before": 88,
+      "removed": 87,
+      "remaining": 1,
+      "reasons": {
+        "mapped ridge junction has documented foot access only": 1,
+        "no corroborated trailhead in saved evidence": 86
+      }
+    },
+    {
+      "filter": "Saved station-to-trailhead car distance and time",
+      "before": 1,
+      "removed": 0,
+      "remaining": 1,
+      "reasons": {}
+    },
+    {
+      "filter": "Car route at most 25 km",
+      "before": 1,
+      "removed": 1,
+      "remaining": 0,
+      "reasons": {
+        "saved car route exceeds road limit": 1
+      }
+    }
+  ],
+  "eligible_count": 0,
+  "eligible_ids": [],
+  "shortlist_ids": [],
+  "origin_snap_m": 27.6906189,
+  "trail_checks": {
+    "12496778": {
+      "ref": "651A",
+      "from": "San Giorgio (Zandobbio)",
+      "to": "San Giorgio (Zandobbio)",
+      "cai_scale": "T",
+      "roundtrip": "yes",
+      "distance": 3.8,
+      "ascent": 75,
+      "descent": 74,
+      "duration_forward": 60,
+      "issues_status": "percorribile",
+      "issues_last_update": "2025-01-05T23:00:00.000000Z",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/1420",
+      "first_lon_lat": [
+        9.8668807,
+        45.6790669
+      ],
+      "route_type": "loop",
+      "road": {
+        "requested_lon_lat": [
+          9.86688,
+          45.67907
+        ],
+        "road_m": 17401.6,
+        "drive_seconds": 1332.1,
+        "destination_snap_m": 0.3424173958,
+        "destination_snap_lon_lat": [
+          9.866881,
+          45.679067
+        ],
+        "snapped_road": "",
+        "retrieved_at": "2026-12-04T17:28:19+01:00"
+      },
+      "head_to_first_stored_vertex_m": 0.35,
+      "head_to_nearest_stored_vertex_m": 0.35,
+      "filter_outcome": {
+        "trail_id": "12496778",
+        "route_type": "loop",
+        "whole_km": "3.8",
+        "first_removal_stage": "Whole-hike distance at most 3.7 km",
+        "first_removal_reason": "whole hike exceeds distance limit"
+      }
+    },
+    "12252749": {
+      "ref": "605",
+      "from": "Spinone al Lago",
+      "to": "Spinone al Lago",
+      "cai_scale": "E",
+      "roundtrip": "yes",
+      "distance": 3.6,
+      "ascent": 275,
+      "descent": 246,
+      "duration_forward": 90,
+      "issues_status": "sconosciuto",
+      "issues_last_update": "2025-01-01T23:00:00.000000Z",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/351",
+      "first_lon_lat": [
+        9.9172366,
+        45.7629205
+      ],
+      "route_type": "loop",
+      "road": {
+        "requested_lon_lat": [
+          9.919283,
+          45.764133
+        ],
+        "road_m": 25210.8,
+        "drive_seconds": 2055.6,
+        "destination_snap_m": 11.89736586,
+        "destination_snap_lon_lat": [
+          9.919419,
+          45.764182
+        ],
+        "snapped_road": "Via Giuseppe Verdi",
+        "retrieved_at": "2026-12-04T17:28:19+01:00",
+        "alternative_distances_m": [
+          25210.8
+        ],
+        "alternative_retrieved_at": "2026-12-04T17:28:56+01:00"
+      },
+      "head_to_first_stored_vertex_m": 208.27,
+      "head_to_nearest_stored_vertex_m": 45.07,
+      "filter_outcome": {
+        "trail_id": "12252749",
+        "route_type": "loop",
+        "whole_km": "3.6",
+        "whole_ascent_m": "275",
+        "first_removal_stage": "Car route at most 25 km",
+        "first_removal_reason": "saved car route exceeds road limit"
+      }
+    },
+    "12247074": {
+      "ref": "622A",
+      "from": "Cresta Monte Pranza",
+      "to": "Cresta Monte Pranza",
+      "cai_scale": "E",
+      "roundtrip": "no",
+      "distance": 0.8,
+      "ascent": 64,
+      "descent": 41,
+      "duration_forward": 30,
+      "issues_status": "percorribile",
+      "issues_last_update": "2025-01-04T23:00:00.000000Z",
+      "public_page": "https://osm2cai.cai.it/hiking-route/id/16",
+      "first_lon_lat": [
+        9.8692902,
+        45.7361382
+      ],
+      "route_type": "out-and-back",
+      "road": null,
+      "saved_approach_elevations_m": [
+        375,
+        1035
+      ],
+      "approximate_approach_net_rise_m": 660,
+      "filter_outcome": {
+        "trail_id": "12247074",
+        "route_type": "out-and-back",
+        "whole_km": "1.6",
+        "whole_ascent_m": "105",
+        "first_removal_stage": "Documented trailhead",
+        "first_removal_reason": "mapped ridge junction has documented foot access only"
+      }
+    }
+  },
+  "forecast": {
+    "trail_id": "12496778",
+    "date": "2026-12-06",
+    "timezone": "Europe/Rome",
+    "retrieved_at": "2026-12-04T17:31:47+01:00",
+    "requested_lon_lat": [
+      9.86688,
+      45.67907
+    ],
+    "forecast_grid_lon_lat": [
+      9.853473,
+      45.675392
+    ],
+    "forecast_grid_offset_m": 1119,
+    "daily": {
+      "time": "2026-12-06",
+      "temperature_2m_min": -0.5,
+      "temperature_2m_max": 8.9,
+      "precipitation_sum": 0.0,
+      "wind_gusts_10m_max": 10.7,
+      "sunrise": "2026-12-06T07:46",
+      "sunset": "2026-12-06T16:36"
+    },
+    "hourly_max_precipitation_probability_percent": 0,
+    "selected_hours": [
+      {
+        "time": "2026-12-06T08:00",
+        "temperature_2m": 3.1,
+        "apparent_temperature": -0.5,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "weather_code": 0,
+        "visibility": 6580.0,
+        "wind_gusts_10m": 6.8
+      },
+      {
+        "time": "2026-12-06T10:00",
+        "temperature_2m": 5.9,
+        "apparent_temperature": 3.4,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "weather_code": 0,
+        "visibility": 13500.0,
+        "wind_gusts_10m": 5.4
+      },
+      {
+        "time": "2026-12-06T11:00",
+        "temperature_2m": 7.8,
+        "apparent_temperature": 5.2,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "weather_code": 0,
+        "visibility": 28720.0,
+        "wind_gusts_10m": 4.3
+      },
+      {
+        "time": "2026-12-06T12:00",
+        "temperature_2m": 8.4,
+        "apparent_temperature": 5.6,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "weather_code": 0,
+        "visibility": 20720.0,
+        "wind_gusts_10m": 4.3
+      },
+      {
+        "time": "2026-12-06T13:00",
+        "temperature_2m": 8.9,
+        "apparent_temperature": 5.8,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "weather_code": 0,
+        "visibility": 5360.0,
+        "wind_gusts_10m": 5.4
+      },
+      {
+        "time": "2026-12-06T14:00",
+        "temperature_2m": 8.7,
+        "apparent_temperature": 5.5,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "weather_code": 0,
+        "visibility": 2960.0,
+        "wind_gusts_10m": 8.0
+      },
+      {
+        "time": "2026-12-06T17:00",
+        "temperature_2m": 4.1,
+        "apparent_temperature": 1.7,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "weather_code": 0,
+        "visibility": 1720.0,
+        "wind_gusts_10m": 6.1
+      }
+    ],
+    "official_context": [
+      {
+        "source": "ARPA Lombardia regional outlook",
+        "issue_date": "2026-12-04",
+        "url": "https://www.arpalombardia.it/temi-ambientali/meteo-e-clima/bollettini-meteorologici/meteo-lombardia",
+        "paraphrase": "Stable high-pressure pattern with cool northerly air and a risk of fog in the plains during colder hours, sometimes persisting into daytime."
+      },
+      {
+        "source": "Aeronautica Militare weekend forecast",
+        "valid_dates": [
+          "2026-12-05",
+          "2026-12-06"
+        ],
+        "url": "https://www.meteoam.it/it/previsioni-fine-settimana",
+        "paraphrase": "Mostly dry Sunday with cold conditions, possible lingering morning cloud in the Po Valley and overnight or early-morning frost in northern lowlands."
+      },
+      {
+        "source": "Italian Civil Protection national alert bulletin",
+        "issue_date": "2026-12-04",
+        "valid_dates": [
+          "2026-12-04",
+          "2026-12-05"
+        ],
+        "url": "https://rischi.protezionecivile.it/it/meteo-idro/allertamento/",
+        "paraphrase": "The bulletin available at verification covered 4 and 5 December. The alert status for Sunday remained unverified."
+      }
+    ]
+  },
+  "inputs_sha256": "8b4f317f265fbf645fbf667aa31a8e9c37f3f50bfcbd44d643189b2ebfe46e6b"
+}

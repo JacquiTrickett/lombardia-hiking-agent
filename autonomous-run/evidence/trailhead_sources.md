@@ -1,0 +1,7 @@
+# Saved trailhead source observations
+
+These are source observations retained on 4 December 2026 for the Bergamo case.
+
+- **651A · trail file `12496778.json`.** The route publisher gives a trace-derived starting point at 45.679070° N, 9.866880° E. It matches the first stored coordinate to the published precision. The Comune di Zandobbio describes paved access near the church of San Giorgio in Campis. The route guide and catalogue can share underlying map data. [Route guide and starting coordinate](https://hikeandfork.com/it/sentieri/san-giorgio-loop/) · [Comune di Zandobbio](https://comune.zandobbio.bg.it/luoghi/1886211/chiesa-san-giorgio-campis)
+- **605 · trail file `12252749.json`.** CAI Bergamo describes a start at Spinone al Lago town hall and nearby parking. The local trail guide publishes Via Giuseppe Verdi 17 at N45° 45.848′, E9° 55.157′ (45.764133° N, 9.919283° E). [CAI Bergamo](https://www.caibergamo.it/geoportale/sentieri/605) · [Local trail guide and coordinates](https://invalcavallina.it/esperienza/spinone-al-lago-bianzano/)
+- **622A · trail file `12247074.json`.** CAI Bergamo describes the mapped ridge route as a branch of trail 622 near a junction at roughly 1,035 m. The documented approach on trail 622 starts in Vigano San Martino at roughly 375 m. The evidence identifies the approach on foot. [CAI Bergamo route 622](https://www.caibergamo.it/geoportale/sentieri/622)

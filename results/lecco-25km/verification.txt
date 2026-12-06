@@ -1,0 +1,5 @@
+results/session_3/guided/04c_routing_evidence.json: Bergamo railway station
+autonomous-run/evidence/04c_routing_evidence.json: Bergamo railway station
+Origin filter: 0 of 2 saved car-routing files match Lecco railway station.
+Eligibility membership and count: undetermined; no drive can be evaluated from the requested origin.
+Displayed order: empty; the search exits before filtering or ranking trails.
